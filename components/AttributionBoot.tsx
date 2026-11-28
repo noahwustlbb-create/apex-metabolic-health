@@ -1,25 +1,32 @@
 'use client'
 
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { captureAttribution, decoratePortalLinks, startAttribution } from '@/lib/attribution'
+import { CONSENT_EVENT, readConsent } from '@/lib/consent'
 
 /**
- * Boots first-touch ad attribution on mount and re-runs capture + portal link
- * decoration on every client-side route change so gclid/gbraid/wbraid/utm_*
- * survive the walk to app.apexmetabolichealth.com.au.
+ * First-touch click ids, only after the visitor accepts cookies. Stores them
+ * in this browser and copies them onto portal links. It does not load Google,
+ * DoubleClick or LeadConnector, including on health pages.
  */
 export default function AttributionBoot() {
   const pathname = usePathname()
+  const [allowed, setAllowed] = useState(false)
 
   useEffect(() => {
-    startAttribution()
+    const sync = () => setAllowed(readConsent() === 'accepted')
+    sync()
+    window.addEventListener(CONSENT_EVENT, sync)
+    return () => window.removeEventListener(CONSENT_EVENT, sync)
   }, [])
 
   useEffect(() => {
+    if (!allowed) return
+    startAttribution()
     captureAttribution()
     decoratePortalLinks()
-  }, [pathname])
+  }, [allowed, pathname])
 
   return null
 }

@@ -44,7 +44,7 @@ const PATHS: Path[] = [
     cta: { label: 'Create your free account', href: START_HREF },
   },
   {
-    id: 'partner', name: 'Non-member', who: 'No monthly membership. Pay standard rates per consult, panel and invoice.',
+    id: 'partner', name: 'Non-member', who: 'No monthly membership. You pay standard rates per consult and panel, plus a clinic dispensing fee and a script release fee on each invoice.',
     lines: [
       { k: 'Initial blood referral', v: '$280' },
       { k: 'Protocol consultation', v: '$199' },
@@ -52,11 +52,11 @@ const PATHS: Path[] = [
       { k: 'Script release fee', v: '$155' },
     ],
     total: { k: 'First 3 months, one invoice', v: '$984 to $1,284' },
-    then: 'Pharmacy price plus a clinic dispensing fee (on average $350 to $650 per invoice). Follow-up blood referrals are $180, hormone consultations $275, and travel letters, referrals and medical certificates are $25 each.',
+    then: 'The medication is at the pharmacy price, plus a clinic dispensing fee (on average $350 to $650 per invoice) and a $155 script release fee. Each further invoice adds both again. Follow-up blood referrals are $180, hormone consultations $275, and travel letters, referrals and medical certificates are $25 each.',
     cta: { label: 'Create your free account', href: START_HREF },
   },
   {
-    id: 'member', tag: 'Most included', name: 'Apex member', who: 'Ongoing care with member rates, pharmacy-only medication pricing and admin and nursing support included. Pause or cancel from your account.', featured: true,
+    id: 'member', tag: 'Most included', name: 'Apex member', who: 'Ongoing care with member rates. You pay the pharmacy price, and the clinic dispensing fee and script release fee are included, with admin and nursing support. Pause or cancel from your account.', featured: true,
     lines: [
       { k: 'Initial blood referral, member rate', v: '$180' },
       { k: 'Protocol consultation, member rate', v: '$125' },
@@ -64,7 +64,7 @@ const PATHS: Path[] = [
       { k: 'Clinic dispensing fee and script release', v: 'Included' },
     ],
     total: { k: 'First 3 months', v: '$602' },
-    then: 'Assumes you join before your first panel: member rates apply from the day you join. You pay the pharmacy price only, with no clinic dispensing fee or clinic markups (saving on average $350 to $650 per invoice). Follow-up blood referrals are $139 for members.',
+    then: 'Assumes you join before your first panel: member rates apply from the day you join. You pay the pharmacy price. The clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee are included. Follow-up blood referrals are $139 for members.',
     cta: { label: 'Join as a member', href: PORTAL_MEMBERSHIP },
   },
 ]
@@ -76,10 +76,11 @@ const FEES: { label: string; single: string; partner: string; member: string }[]
   { label: 'Hormone consultation', single: '$275', partner: '$275', member: '$199' },
   { label: 'Protocol consultation', single: '$199', partner: '$199', member: '$125' },
   { label: 'Monthly membership', single: 'None', partner: 'None', member: '$99 a month' },
-  { label: 'Medication', single: 'Pharmacy price', partner: 'Pharmacy price + clinic dispensing fee (avg $350 to $650/invoice)', member: 'Pharmacy price only, no clinic dispensing fee or clinic markups' },
-  { label: 'Script release fee', single: '$155', partner: '$155', member: 'Free' },
-  { label: 'Travel letters, referrals & medical certificates', single: '$25 each', partner: '$25 each', member: 'Free' },
-  { label: 'Admin, nursing team & clarity calls', single: 'Standard', partner: 'Standard', member: 'Included (non-scripted clarity calls with doctors)' },
+  { label: 'Medication', single: 'Pharmacy price', partner: 'Pharmacy price, plus dispensing fee and script release', member: 'Pharmacy price. Dispensing fee and script release included' },
+  { label: 'Clinic dispensing fee', single: 'None', partner: 'On average $350 to $650 per invoice', member: 'Included' },
+  { label: 'Script release fee', single: '$155', partner: '$155', member: 'Included' },
+  { label: 'Travel letters, referrals and medical certificates', single: '$25 each', partner: '$25 each', member: 'Included' },
+  { label: 'Admin, nursing team and clarity calls', single: 'Standard', partner: 'Standard', member: 'Included (non-scripted clarity calls with doctors)' },
   { label: 'Health-system score history', single: 'Latest two', partner: 'Latest two', member: 'Every panel' },
   { label: 'Ask about your results', single: '5 a month', partner: '5 a month', member: 'Unlimited' },
   { label: 'Your plan and GP summary', single: 'Included', partner: 'Included', member: 'Included' },
@@ -105,11 +106,11 @@ const NOT_ON_PRICING = ['Can I cancel the membership?', 'What if I change my min
 
 const PRICING_FAQS: Faq[] = [
   { q: 'Is there a lock-in contract?', a: 'No. Pause or cancel your membership from your account. Clinical reviews happen about every 3 months. That is a clinical schedule, not a commercial one.' },
-  { q: 'What does the membership fee cover?', a: 'The $99 a month membership covers: member rates on every blood panel and consultation, pharmacy price only on medication with no clinic dispensing fee or clinic markups (saving on average $350 to $650 per invoice), free script release, free referrals, medical certificates and travel letters, admin and nursing team support, and non-scripted clarity calls with doctors.' },
+  { q: 'What does the membership fee cover?', a: 'The $99 a month membership covers member rates on every blood panel and consultation, the pharmacy price on medication, the clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee included, free referrals, medical certificates and travel letters, admin and nursing team support, and non-scripted clarity calls with doctors.' },
   { q: 'When does membership activate?', a: 'The day you join, from your account. You can join before your first blood panel and consult, and member rates apply to anything you book after joining.' },
-  { q: 'Are there any hidden fees?', a: 'No. Every fee is on this page before you start, including the clinic dispensing fee for non-members. No discovery call fees and no bundled packages.' },
+  { q: 'Are there any hidden fees?', a: 'Every fee is on this page before you start. Non-member medication invoices add a clinic dispensing fee (on average $350 to $650 per invoice) and a $155 script release fee. Members have those two fees included. No discovery call fees and no bundled packages.' },
   { q: 'What is your refund policy?', a: <>Not happy after your consult? Contact us and we refund the consult fee, less a $50 admin fee. Cancel at least 4 hours before your appointment for a full refund. Blood panel referrals are not refundable once issued, and medication invoices once dispensed. None of this limits your rights under the Australian Consumer Law. Full details are in our <Link href="/terms">terms</Link>.</> },
-  { q: 'What else should I know before I pay?', a: 'Prices may change over time. For non-members, medication invoices include a clinic dispensing fee (on average $350 to $650 per invoice); for Apex members, you pay the pharmacy price only with no clinic dispensing fee or clinic markups. Prescription fees are paid before your script is issued. A consult does not guarantee a prescription: your doctor only prescribes where it is clinically appropriate.' },
+  { q: 'What else should I know before I pay?', a: 'Prices may change over time. For non-members, each medication invoice adds a clinic dispensing fee (on average $350 to $650) and a $155 script release fee, both paid before the script is issued. For members, you pay the pharmacy price and those two fees are included. A consult does not guarantee a prescription: your doctor only prescribes where it is clinically appropriate.' },
 ]
 
 export default function PricingPage() {
@@ -122,8 +123,8 @@ export default function PricingPage() {
         <InnerHero
           kicker="Pricing"
           title="What it costs, added up."
-          lead="Every fee is on this page before you start. One blood panel, a doctor who reads it with you, and three ways to be treated. Private clinic, no Medicare rebate."
-          cap={['No hidden fees', 'No lock-in', 'Member rates from day one']}
+          lead="Every fee is on this page before you start, including the clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee. One blood panel, a doctor who reads it with you, and three ways to be treated. Private clinic, no Medicare rebate."
+          cap={['Fees listed here', 'No lock-in', 'Member rates from day one']}
           sidePhoto={SHOTS.kitchenMan}
         />
         <CoreHealthPanels variant="pricing" />
@@ -211,7 +212,7 @@ export default function PricingPage() {
 
         <section className="al-sec" aria-labelledby="pr-savings">
           <div className="container-x">
-            <Head id="pr-savings" kicker="6-month savings example" title="How membership pays for itself." cap={['Member vs non-member', 'Illustrative 6-month cycle', 'No lock-in']} />
+            <Head id="pr-savings" kicker="6-month example" title="One worked example." cap={['Member vs non-member', 'Illustrative only', 'No lock-in']} />
             <div className="al-card ip-path" data-featured="true" style={{ maxWidth: 680 }}>
               <span className="ip-path-tag">6-month example</span>
               <h3>Apex member vs non-member</h3>

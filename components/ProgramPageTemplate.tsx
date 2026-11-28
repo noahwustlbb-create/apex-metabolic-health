@@ -58,11 +58,6 @@ export interface ProgramPageConfig {
   mechanismFeatures: { title: string; body: string }[]
   mechanismImage?: string
 
-  /** Retained for reference only. NOT rendered: AHPRA prohibits testimonials
-   *  about clinical care in advertising a regulated health service, and a
-   *  disclaimer does not cure one. See DESIGN.md -> Regulatory Constraints. */
-  testimonials: { name: string; date: string; highlight: string; full: string }[]
-
   faqs: { q: string; a: string }[]
 
   ctaHeadline: string

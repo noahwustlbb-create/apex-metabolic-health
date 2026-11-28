@@ -1,18 +1,16 @@
 import type { Metadata, Viewport } from 'next'
 import localFont from 'next/font/local'
-import Script from 'next/script'
 import './globals.css'
 import SmoothScroll from '@/components/SmoothScroll'
 import ReferralCapture from '@/components/ReferralCapture'
 import AttributionBoot from '@/components/AttributionBoot'
+import ConsentBanner from '@/components/ConsentBanner'
+import { CONSENT_DEFAULT_SCRIPT } from '@/lib/consent'
 import { CLINIC_EMAIL, CLINIC_PHONE_E164 } from '@/lib/contact'
 import { SignupGateProvider } from '@/context/SignupGateContext'
 import { ThemeProvider } from '@/components/ThemeProvider'
 import MotionProvider from '@/components/MotionProvider'
 import { AudienceProvider, AUDIENCE_BOOT } from '@/components/audience/Audience'
-
-const GA_ID = 'G-DFH5B44HVQ'
-const AW_ID = 'AW-18089713060'
 
 // Fonts are hosted in the repo (app/fonts), not fetched from Google at build time: the build's
 // Google fetch failed at random on Vercel (15 Nov 2026, "An error occurred in next/font"). These are
@@ -135,38 +133,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Women's site: rose before first paint, no blue flash (components/audience). */}
         <script dangerouslySetInnerHTML={{ __html: AUDIENCE_BOOT }} />
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.dataset.js='1'" }} />
+        {/* Consent Mode defaults only. Tags load from components/ConsentBanner after Accept. */}
+        <script dangerouslySetInnerHTML={{ __html: CONSENT_DEFAULT_SCRIPT }} />
       </head>
       <body className="antialiased overflow-x-clip">
-        {/* Google Tag Manager */}
-        <Script id="gtm-script" strategy="lazyOnload">
-          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','GTM-KTMMBP3M');`}
-        </Script>
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-KTMMBP3M"
-            height="0"
-            width="0"
-            style={{ display: 'none', visibility: 'hidden' }}
-          />
-        </noscript>
-        {/* End Google Tag Manager */}
-        <Script
-          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-          strategy="lazyOnload"
-        />
-        <Script id="gtag-init" strategy="lazyOnload">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${GA_ID}');
-            gtag('config', '${AW_ID}');
-          `}
-        </Script>
         <a className="skip-link" href="#main-content">Skip to main content</a>
         <SmoothScroll />
         <ReferralCapture />
@@ -180,12 +150,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </MotionProvider>
         </ThemeProvider>
         </AudienceProvider>
-        <Script
-          id="ghl-external-tracking"
-          src="https://links.apexmetabolichealth.com.au/js/external-tracking.js"
-          data-tracking-id="tk_f305a784711e4fb7ba579d4cc0264718"
-          strategy="lazyOnload"
-        />
+        <ConsentBanner />
       </body>
     </html>
   )
