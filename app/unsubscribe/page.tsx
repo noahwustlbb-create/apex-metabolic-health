@@ -78,8 +78,8 @@ export default function UnsubscribePage() {
               <div className="rounded-xl px-5 py-4 mb-7"
                 style={{ background: 'rgba(53,164,224,0.05)', border: '1px solid rgba(53,164,224,0.15)' }}>
                 <p className="text-xs leading-relaxed" style={{ color: 'var(--text-primary)', opacity: 0.8 }}>
-                  This stops marketing and educational emails only. Messages about your own care — appointment
-                  confirmations, pathology requests, results and clinical updates — will continue, as they&apos;re part
+                  This stops marketing and educational emails only. Messages about your own care, appointment
+                  confirmations, pathology requests, results and clinical updates, will continue, as they&apos;re part
                   of your treatment.
                 </p>
               </div>

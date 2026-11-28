@@ -4,7 +4,7 @@ import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
 
 const HORMONE_PANEL = [
-  'Free & Total Testosterone',
+  'Core Hormone Markers (Total & Free)',
   'Oestradiol (E2)',
   'SHBG',
   'FSH / LH',

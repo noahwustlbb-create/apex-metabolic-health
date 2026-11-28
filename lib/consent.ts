@@ -2,6 +2,7 @@
 // until the value is "accepted". Ad tags also stay unloaded on health pages.
 
 export const CONSENT_STORAGE_KEY = 'apex-consent'
+export const CONSENT_EVENT = 'apex-consent-change'
 
 export type ConsentChoice = 'accepted' | 'rejected'
 
@@ -65,4 +66,5 @@ export function writeConsent(choice: ConsentChoice): void {
   } catch {
     /* private mode: the in-memory choice still holds for this page */
   }
+  window.dispatchEvent(new Event(CONSENT_EVENT))
 }

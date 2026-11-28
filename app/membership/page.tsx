@@ -8,7 +8,7 @@ import ImageryNote from '@/components/ImageryNote'
 /**
  * /membership in the AlgoRx "Performance Club" treatment (12 Nov 2026), Apex's
  * own model: no points, no tiers. Dark photo hero (no price on the first
- * screen) -> three bordered dark cards (member pricing, free escripts, reviews
+ * screen) -> three bordered dark cards (member pricing, free script release, reviews
  * about every 3 months) -> the one tier card, Apex Member $99 a month, on a
  * texture, with what's included as ticks -> FAQ accordion -> CTA to the portal
  * membership page (lib/portal.ts). Facts from the live pricing data; no
@@ -22,17 +22,17 @@ const Ic = {
 }
 
 const CARDS = [
-  { k: 'Member pricing', t: 'Member rates on everything.', b: 'Your first panel at $199 instead of $280, follow-ups at $139, consults at the member rate, and medication at the pharmacy cost price. The AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee are included.', ic: Ic.tag },
-  { k: 'Free escripts', t: 'No escript fee.', b: 'The $155 escript release fee is included. Scripts go to our approved cGMP partner pharmacies or to your own pharmacy (not NSW).', ic: Ic.script },
-  { k: 'Reviews', t: 'A review about every 3 months.', b: 'Follow-up bloods and a doctor review built into your plan, with nursing check-ins every 6 to 8 weeks in between.', ic: Ic.review },
+  { k: 'Member pricing', t: 'Member rates on everything.', b: 'Initial blood referral at $199 instead of $280, follow-ups at $139, consults at the member rate. You pay the pharmacy price. The clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee are included.', ic: Ic.tag },
+  { k: 'Free script release', t: 'No script release fee.', b: 'The $155 script release fee is included, along with free referrals, medical certificates and travel letters.', ic: Ic.script },
+  { k: 'Ongoing care', t: 'Admin, nursing and clarity calls.', b: 'Admin and nursing team support included, plus non-scripted clarity calls with doctors and reviews about every 3 months.', ic: Ic.review },
 ]
 
 const TICKS = [
-  'First blood panel $199, follow-ups $139',
-  'Program consult $125, hormone consult $199',
-  'Medication at pharmacy cost. AHI fee included (on average $350 to $650 per order, from $50)',
-  'Escript fee included ($155)',
-  'Referrals, medical certificates, health summaries and travel letters included',
+  'Initial blood referral $199, follow-up blood referral $139',
+  'Hormone consultation $199, protocol consultation $125',
+  'Pharmacy price. Clinic dispensing fee included (on average $350 to $650 per invoice)',
+  'Script release fee included ($155), plus referrals, medical certificates and travel letters',
+  'Admin and nursing team included, plus non-scripted clarity calls with doctors',
   'Pause or cancel from your account, no lock-in',
 ]
 
@@ -41,15 +41,15 @@ const INCLUDED = [
   { t: 'Eight health-system scores, trended', b: 'Hormones, metabolic, heart, thyroid, nutrients, liver, kidney and blood, each scored from your own markers across every panel you have done.' },
   { t: 'Ask about your results, any time', b: 'Plain-English answers grounded in your own markers and your doctor’s written assessment. Members ask without limit.' },
   { t: 'Your plan, after every panel', b: 'One page: your scores, the markers your doctor is watching, the written assessment and the next review date. Hand it to your GP.' },
-  { t: 'Priority clinical support', b: 'Your care team between consultations, not just at them. Questions answered, concerns escalated.' },
+  { t: 'Admin, nursing and doctor clarity calls', b: 'Admin and nursing team support included between consultations, plus non-scripted clarity calls with doctors when you need them.' },
   { t: 'Full patient portal access', b: 'Results, trends, bookings, documents and messages to your care team, in one place.' },
 ]
 
 const FAQS: Faq[] = [
   { q: 'Can I cancel the membership?', a: 'Yes. Membership is month to month with no lock-in contract. Pause or cancel from your account.' },
   { q: 'When does membership activate?', a: 'The day you join, from your account. You can join before your first blood panel and consult, and member rates apply to anything you book after joining.' },
-  { q: 'What does the fee cover?', a: 'Medication at the pharmacy cost price, with the AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee included on partner-pharmacy orders, member rates on every panel and consult, nursing check-ins, referrals and certificates, and priority support between reviews.' },
-  { q: 'Do I have to be a member to be treated?', a: <>No. You can pay per consult and fill scripts at any pharmacy, or use our partner pharmacy and pay per order. Membership is the path with the fees included. The three paths are added up on the <Link href="/pricing">pricing page</Link>.</> },
+  { q: 'What does the fee cover?', a: 'Member rates on every blood panel and consult, the pharmacy price on medication, the clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee included, free referrals, medical certificates and travel letters, admin and nursing team support, and non-scripted clarity calls with doctors.' },
+  { q: 'Do I have to be a member to be treated?', a: <>No. Non-members pay per consult and panel, plus a clinic dispensing fee (on average $350 to $650 per invoice) and a $155 script release fee. See the full breakdown and 6-month example on the <Link href="/pricing">pricing page</Link>.</> },
   { q: 'Does membership guarantee a prescription?', a: 'No. A doctor only prescribes where it is clinically appropriate, member or not. Membership changes what you pay, never what a doctor decides.' },
   { q: 'Can I claim it on Medicare?', a: 'No. Apex is a fully private clinic, so there is no Medicare rebate on membership, consults or bloods.' },
 ]
@@ -62,7 +62,7 @@ export default function MembershipPage() {
         <InnerHero
           kicker="Membership"
           title="Ongoing care, one monthly fee."
-          lead="Apex Member: member rates on every panel and consult, medication at pharmacy cost with the AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee included, and a doctor review about every 3 months. Pause or cancel from your account."
+          lead="Apex Member ($99/month): member rates on every panel and consult, the pharmacy price on medication, the clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee included, and ongoing admin, nursing and doctor clarity support. Pause or cancel from your account."
           cap={['No lock-in', 'Member rates from day one', 'Cancel from your account']}
           photo={SHOTS.benchDusk}
           ctaLabel="Join as a member"
@@ -72,7 +72,7 @@ export default function MembershipPage() {
 
         <section className="al-sec" aria-labelledby="mb-cards">
           <div className="container-x">
-            <Head id="mb-cards" kicker="What members get" title="Three things change." cap={['Member pricing', 'Free escripts', 'Reviews every 3 months']} />
+            <Head id="mb-cards" kicker="What members get" title="Three things change." cap={['Member pricing', 'Free script release', 'Reviews every 3 months']} />
             <ul className="ip-cards" role="list">
               {CARDS.map((c, i) => (
                 <li key={c.k} className="al-card ip-card" data-dark>

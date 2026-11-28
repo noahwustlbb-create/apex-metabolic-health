@@ -6,27 +6,34 @@ import ImageryNote from '@/components/ImageryNote'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { Suspense } from 'react'
 import { captureLead } from '@/lib/captureLead'
-
+import { captureAttribution, decorateUrl } from '@/lib/attribution'
 import { PORTAL_ORIGIN, safeSignupRedirect } from '@/lib/portal'
+
+const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/
 
 function SignupFormInner() {
   const router = useRouter()
   const params = useSearchParams()
-  // Accounts are created in the portal (Supabase auth) — this page only collects
+  // Accounts are created in the portal (Supabase auth): this page only collects
   // the email and hands off. It must never ask for a password it cannot use.
   const redirect = safeSignupRedirect(params.get('redirect'))
 
-  const [form, setForm] = useState({ email: '', emailConfirm: '' })
+  const [email, setEmail] = useState('')
+  const [touched, setTouched] = useState(false)
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(false)
 
-  const valid =
-    form.email.includes('@') &&
-    form.email === form.emailConfirm
+  const trimmedEmail = email.trim()
+  const valid = EMAIL_RE.test(trimmedEmail)
+  const showInvalid = touched && trimmedEmail.length > 0 && !valid
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
-    if (!valid) return
+    setTouched(true)
+    if (!valid) {
+      setError('Please enter a valid email address.')
+      return
+    }
     setError('')
     setLoading(true)
 
@@ -34,7 +41,7 @@ function SignupFormInner() {
     // portal, so a delivery failure must never block the redirect.
     try {
       await captureLead({
-        email: form.email,
+        email: trimmedEmail,
         source: 'signup',
         program: 'New account registration',
       })
@@ -42,10 +49,13 @@ function SignupFormInner() {
       /* captureLead already logs; both channels down shouldn't strand the user */
     }
     // The portal lives on a different origin, so next/router can't navigate there.
-    // Only the portal gets the email in its URL, to prefill its own signup form.
+    // Only the portal gets the email in its URL, to prefill its own signup form,
+    // along with any captured ad attribution params.
     if (redirect.startsWith(PORTAL_ORIGIN + '/')) {
+      const attribution = captureAttribution()
       const sep = redirect.includes('?') ? '&' : '?'
-      window.location.href = `${redirect}${sep}email=${encodeURIComponent(form.email.trim())}`
+      const target = `${redirect}${sep}email=${encodeURIComponent(trimmedEmail)}`
+      window.location.href = decorateUrl(target, attribution)
     } else {
       router.push(redirect)
     }
@@ -71,26 +81,18 @@ function SignupFormInner() {
           <label className="su-field">
             <span>Email</span>
             <input
-              id="su-email" type="email" autoComplete="email" placeholder="you@example.com"
-              value={form.email}
-              onChange={e => setForm(f => ({ ...f, email: e.target.value }))}
-              className={'su-input' + bad(!!form.email && !form.email.includes('@'))}
+              id="su-email" type="email" inputMode="email" autoComplete="email" placeholder="you@example.com"
+              value={email}
+              onChange={e => { setEmail(e.target.value); if (error) setError('') }}
+              onBlur={() => setTouched(true)}
+              aria-invalid={showInvalid || !!error}
+              className={'su-input' + bad(showInvalid || !!error)}
               required
             />
-          </label>
-          <label className="su-field">
-            <span>Confirm email</span>
-            <input
-              id="su-email-confirm" type="email" autoComplete="email" placeholder="Type it again"
-              value={form.emailConfirm}
-              onChange={e => setForm(f => ({ ...f, emailConfirm: e.target.value }))}
-              className={'su-input' + bad(!!form.emailConfirm && form.emailConfirm !== form.email)}
-              required
-            />
-            {form.emailConfirm && form.emailConfirm !== form.email && <em className="su-err">The two emails do not match yet.</em>}
+            {showInvalid && <em className="su-err">Please enter a valid email address.</em>}
           </label>
 
-          {error && <p className="su-err" role="alert">{error}</p>}
+          {error && !showInvalid && <p className="su-err" role="alert">{error}</p>}
 
           <button type="submit" disabled={!valid || loading} className="al-pill al-pill-lg su-submit">
             {loading ? 'Continuing' : 'Continue'}

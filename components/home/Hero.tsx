@@ -28,7 +28,7 @@ type Region = {
 const REGIONS: Region[] = [
   {
     id: 'hormones', short: 'Hormones', label: 'Hormones',
-    markers: { male: 'Testosterone, SHBG, oestradiol, LH, FSH and prolactin', female: 'Oestradiol, progesterone, testosterone, LH, FSH and prolactin' },
+    markers: { male: 'Androgens, SHBG, oestradiol, LH, FSH and prolactin', female: 'Oestradiol, progesterone, androgens, LH, FSH and prolactin' },
     t: 'hormone', why: 'energy', whyLabel: 'hormones',
     at: { male: [0.5, 0.088], female: [0.5, 0.078] },
   },
@@ -40,7 +40,7 @@ const REGIONS: Region[] = [
   },
   {
     id: 'recovery', short: 'Recovery', label: 'Recovery',
-    markers: { male: 'Testosterone, IGF-1, cortisol and hs-CRP', female: 'Testosterone, cortisol, iron studies and hs-CRP' },
+    markers: { male: 'Androgens, IGF-1, cortisol and hs-CRP', female: 'Androgens, cortisol, iron studies and hs-CRP' },
     t: 'recovery', why: 'recovery', whyLabel: 'recovery',
     at: { male: [0.2, 0.39], female: [0.21, 0.39] },
   },

@@ -3,7 +3,7 @@ import type { ProgramPageConfig } from '@/components/ProgramPageTemplate'
 const STANDARD_STEPS: ProgramPageConfig['processSteps'] = [
   { title: 'Create your account', body: 'Register at app.apexmetabolichealth.com.au in under two minutes. No GP referral required.', time: '2 MIN' },
   { title: 'Complete pathology testing', body: 'We issue your referral electronically. Attend an accredited collection centre near you.', time: '45 MIN' },
-  { title: 'Telehealth consultation', body: 'Your AHPRA-registered doctor reviews your results with you and, if treatment is suitable, builds a plan around them.', time: '45–60 MIN' },
+  { title: 'Telehealth consultation', body: 'Your AHPRA-registered doctor reviews your results with you and, if treatment is suitable, builds a plan around them.', time: '30 MIN' },
   { title: 'Ongoing clinical care', body: 'Protocol dispensed discreetly via approved cGMP partner pharmacies, Australia-wide. 3-monthly reviews built in from day one.', time: 'ONGOING' },
 ]
 
@@ -67,7 +67,6 @@ export const hormoneOptimisationConfig: ProgramPageConfig = {
     { title: 'Cognitive sharpness', body: 'Brain fog and poor concentration have many possible causes, including hormone, thyroid and nutrient markers. Testing helps your doctor narrow them down.' },
     { title: 'Mood and drive', body: 'Low drive, flat mood and irritability can have a hormonal component. Your doctor reviews your markers and history together before suggesting anything.' },
   ],
-
 
   faqs: [
     { q: 'Why might I need two blood tests?', a: 'For some hormone markers, clinical guidelines call for two separate fasted morning blood draws (7am to 11am, on different days) before treatment can be considered. Where that applies, both referrals are issued as part of your pathway.' },
@@ -223,8 +222,8 @@ export const hairRestorationConfig: ProgramPageConfig = {
   processSteps: [
     { title: 'Create your account', body: 'Register in under two minutes. No GP referral required.', time: '2 MIN' },
     { title: 'Complete pathology testing', body: 'Hormone-focused blood panel at a collection centre near you. Most results back in about 48 hours.', time: '30 MIN' },
-    { title: 'Doctor consultation', body: 'Your AHPRA-registered doctor reviews your panel and builds a protocol specifically around your hormonal profile.', time: '45 MIN' },
-    { title: 'Protocol dispatched', body: 'Your treatment dispensed discreetly via approved cGMP partner pharmacies, Australia-wide. Clinical reviews every 3–6 months.', time: 'ONGOING' },
+    { title: 'Doctor consultation', body: 'Your AHPRA-registered doctor reviews your panel and builds a protocol specifically around your hormonal profile.', time: '30 MIN' },
+    { title: 'Protocol dispatched', body: 'Your treatment dispensed discreetly via approved cGMP partner pharmacies, Australia-wide. Clinical reviews every 3 to 6 months.', time: 'ONGOING' },
   ],
 
   mechanismHeadline: 'Why clinical hair loss treatment is different.',
@@ -378,7 +377,7 @@ export const pathologyConfig: ProgramPageConfig = {
   processSteps: [
     { title: 'Create your account', body: 'Register in under two minutes. Your doctor referral issued the same business day.', time: '2 MIN' },
     { title: 'Collect your bloods', body: 'Attend any accredited collection centre near you. Most tests require a fasted morning sample.', time: '30 MIN' },
-    { title: 'Doctor review', body: 'Your AHPRA-registered doctor reviews every marker in the context of your health history and goals, not just against reference ranges.', time: '45 MIN' },
+    { title: 'Doctor review', body: 'Your AHPRA-registered doctor reviews every marker in the context of your health history and goals, not just against reference ranges.', time: '30 MIN' },
     { title: 'Your results explained', body: 'Full interpretation of your results with specific recommendations. Follow-up pathway if any markers require clinical attention.', time: 'SAME DAY' },
   ],
 
@@ -393,7 +392,7 @@ export const pathologyConfig: ProgramPageConfig = {
 
 
   faqs: [
-    { q: 'Do I need to be fasting for the blood test?', a: 'Most markers in our comprehensive panel require a fasted sample, typically 10–12 hours without food or drinks other than water. Your collection centre will confirm this when you attend.' },
+    { q: 'Do I need to be fasting for the blood test?', a: 'Most markers in our comprehensive panel require a fasted sample, typically 10 to 12 hours without food or drinks other than water. Your collection centre will confirm this when you attend.' },
     { q: 'What if my results identify something that needs treatment?', a: 'If your panel identifies suboptimal markers that warrant clinical attention, your doctor will discuss treatment options appropriate to your specific results. This may include referral to one of our clinical programs.' },
     ...SHARED_FAQS,
   ],
@@ -509,7 +508,7 @@ export const skinRegenerationConfig: ProgramPageConfig = {
   processSteps: [
     { title: 'Create your account', body: 'Register in under two minutes. No GP referral required.', time: '2 MIN' },
     { title: 'Complete pathology testing', body: 'Hormone and skin-relevant blood panel at a collection centre near you. Most results back in about 48 hours.', time: '30 MIN' },
-    { title: 'Doctor consultation', body: 'Your doctor reviews your panel and skin health history to build a protocol addressing your specific biological drivers.', time: '45 MIN' },
+    { title: 'Doctor consultation', body: 'Your doctor reviews your panel and skin health history to build a protocol addressing your specific biological drivers.', time: '30 MIN' },
     { title: 'Protocol dispatched', body: 'Treatment dispensed discreetly via approved cGMP partner pharmacies, with regular clinical reviews.', time: 'ONGOING' },
   ],
 

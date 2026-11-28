@@ -277,9 +277,9 @@ const ClubIc = {
   review: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6" /><path d="M20 4v5h-5" /></svg>,
 }
 const CLUB = [
-  { k: 'Member pricing', t: 'Member rates on everything.', b: 'Panels, consults and follow-ups at the member rate. For members, medication is at the pharmacy cost price, and the AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee are included.', ic: ClubIc.tag },
-  { k: 'Free escripts', t: 'No escript fee.', b: 'The $155 escript release fee is included. Scripts go to our approved cGMP partner pharmacies or to your own pharmacy.', ic: ClubIc.script },
-  { k: 'Reviews', t: 'A review about every 3 months.', b: 'Follow-up bloods and a doctor review built into your plan, with nursing check-ins in between.', ic: ClubIc.review },
+  { k: 'Member pricing', t: 'Member rates on everything.', b: 'Panels, consults and follow-ups at the member rate. You pay the pharmacy price. The clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee are included.', ic: ClubIc.tag },
+  { k: 'Free script release', t: 'No script release fee.', b: 'The $155 script release fee is included, along with referrals, medical certificates and travel letters.', ic: ClubIc.script },
+  { k: 'Ongoing care', t: 'Admin, nursing and clarity calls.', b: 'Admin and nursing team included, non-scripted clarity calls with doctors, and reviews about every 3 months.', ic: ClubIc.review },
 ]
 export function HomeClub() {
   // Noah, 13 Nov 2026: "push the apex membership", AlgoRx's "Join The Performance Club." band (IMG_2196-2198).
@@ -315,7 +315,7 @@ export function HomeClub() {
 /** 05 Why Apex: three reasons beside a patient-side photo (principles live in Approach). */
 const REASONS = [
   { k: 'Doctors', t: 'Australian-registered doctors.', b: 'Every plan is set by an AHPRA-registered doctor who works in hormone and metabolic health. NATA-accredited pathology, cGMP partner pharmacies.' },
-  { k: 'Pricing', t: 'Fees listed up front.', b: 'The pricing page lists every fee before you start, including the AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee on partner-pharmacy orders. No lock-in.', link: { href: '/pricing', label: 'See pricing' } },
+  { k: 'Pricing', t: 'Fees listed up front.', b: 'The pricing page lists every fee before you start, including the clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee. No lock-in.', link: { href: '/pricing', label: 'See pricing' } },
   { k: 'Care', t: 'Personalised care.', b: 'Your plan starts from your own numbers and changes when they do. You can ask about your results any time in your portal.' },
 ]
 export function WhyApex() {

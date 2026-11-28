@@ -15,7 +15,7 @@ const GAUGES = [
   { k: 'Longevity', v: '81', of: 'system score', pct: 0.81 },
 ]
 const ROWS = [
-  { m: 'Total testosterone', r: 'Hormones',  s: 'In range' },
+  { m: 'Hormone profile',    r: 'Hormones',  s: 'In range' },
   { m: 'HbA1c',              r: 'Metabolic', s: 'Discuss' },
   { m: 'hs-CRP',             r: 'Longevity', s: 'In range' },
   { m: 'Ferritin',           r: 'Recovery',  s: 'Discuss' },

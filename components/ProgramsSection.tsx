@@ -17,7 +17,7 @@ const PROGRAMS = [
     glowColor: 'rgba(72,144,247,0.04)',
     tag: 'Most common',
     focus: [
-      'Low testosterone, libido, and drive',
+      'Low hormone levels, libido, and drive',
       'Fatigue and poor sleep quality',
       'Body composition changes: fat gain, muscle loss',
       'Brain fog and reduced motivation',
@@ -42,7 +42,7 @@ const PROGRAMS = [
     focus: [
       'Reduced libido and sexual drive',
       'Erectile dysfunction, clinically assessed',
-      'Low testosterone with sexual symptoms',
+      'Hormone imbalance with sexual symptoms',
       'Hormonal contributors to sexual health',
     ],
     href: '/programs/sexual-health',
