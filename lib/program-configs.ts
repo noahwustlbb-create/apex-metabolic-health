@@ -3,7 +3,7 @@ import type { ProgramPageConfig } from '@/components/ProgramPageTemplate'
 const STANDARD_STEPS: ProgramPageConfig['processSteps'] = [
   { title: 'Create your account', body: 'Register at app.apexmetabolichealth.com.au in under two minutes. No GP referral required.', time: '2 MIN' },
   { title: 'Complete pathology testing', body: 'We issue your referral electronically. Attend an accredited collection centre near you.', time: '45 MIN' },
-  { title: 'Telehealth consultation', body: 'Your AHPRA-registered doctor reviews your results with you and, if treatment is suitable, builds a plan around them.', time: '45–60 MIN' },
+  { title: 'Telehealth consultation', body: 'Your AHPRA-registered doctor reviews your results with you and, if treatment is suitable, builds a plan around them.', time: '45 to 60 MIN' },
   { title: 'Ongoing clinical care', body: 'Protocol dispensed discreetly via approved cGMP partner pharmacies, Australia-wide. 3-monthly reviews built in from day one.', time: 'ONGOING' },
 ]
 
@@ -239,7 +239,7 @@ export const hairRestorationConfig: ProgramPageConfig = {
     { title: 'Create your account', body: 'Register in under two minutes. No GP referral required.', time: '2 MIN' },
     { title: 'Complete pathology testing', body: 'Hormone-focused blood panel at a collection centre near you. Most results back in about 48 hours.', time: '30 MIN' },
     { title: 'Doctor consultation', body: 'Your AHPRA-registered doctor reviews your panel and builds a protocol specifically around your hormonal profile.', time: '45 MIN' },
-    { title: 'Protocol dispatched', body: 'Your treatment dispensed discreetly via approved cGMP partner pharmacies, Australia-wide. Clinical reviews every 3–6 months.', time: 'ONGOING' },
+    { title: 'Protocol dispatched', body: 'Your treatment dispensed discreetly via approved cGMP partner pharmacies, Australia-wide. Clinical reviews every 3 to 6 months.', time: 'ONGOING' },
   ],
 
   mechanismHeadline: 'Why clinical hair loss treatment is different.',
@@ -428,7 +428,7 @@ export const pathologyConfig: ProgramPageConfig = {
   ],
 
   faqs: [
-    { q: 'Do I need to be fasting for the blood test?', a: 'Most markers in our comprehensive panel require a fasted sample, typically 10–12 hours without food or drinks other than water. Your collection centre will confirm this when you attend.' },
+    { q: 'Do I need to be fasting for the blood test?', a: 'Most markers in our comprehensive panel require a fasted sample, typically 10 to 12 hours without food or drinks other than water. Your collection centre will confirm this when you attend.' },
     { q: 'What if my results identify something that needs treatment?', a: 'If your panel identifies suboptimal markers that warrant clinical attention, your doctor will discuss treatment options appropriate to your specific results. This may include referral to one of our clinical programs.' },
     ...SHARED_FAQS,
   ],

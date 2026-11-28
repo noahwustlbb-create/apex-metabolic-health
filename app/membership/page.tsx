@@ -72,7 +72,7 @@ export default function MembershipPage() {
 
         <section className="al-sec" aria-labelledby="mb-cards">
           <div className="container-x">
-            <Head id="mb-cards" kicker="What members get" title="Three things change." cap={['Member pricing', 'Free escripts', 'Reviews every 3 months']} />
+            <Head id="mb-cards" kicker="What members get" title="Three things change." cap={['Member pricing', 'Free script release', 'Reviews every 3 months']} />
             <ul className="ip-cards" role="list">
               {CARDS.map((c, i) => (
                 <li key={c.k} className="al-card ip-card" data-dark>

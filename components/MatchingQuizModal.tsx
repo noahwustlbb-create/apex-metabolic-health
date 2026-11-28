@@ -30,8 +30,8 @@ const QUIZ = [
     question: 'What is your age bracket?',
     options: [
       { label: 'Under 35', value: 'u35' },
-      { label: '35–45', value: '35-45' },
-      { label: '46–55', value: '46-55' },
+      { label: '35 to 45', value: '35-45' },
+      { label: '46 to 55', value: '46-55' },
       { label: 'Over 55', value: 'o55' },
     ],
   },

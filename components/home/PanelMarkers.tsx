@@ -13,7 +13,7 @@ const ease = [0.22, 1, 0.36, 1] as const
 // Mirrors the iMedical panels exactly (checkout, 17 Sep 2026). Change both together.
 const MEN = [
   ['Hormones', 'Total and free androgen markers, SHBG, oestradiol, LH, FSH, prolactin, progesterone, DHEA-S, cortisol'],
-  ['Growth', 'IGF-1, growth hormone'],
+  ['Growth', 'IGF-1, growth markers'],
   ['Thyroid', 'TSH'],
   ['Prostate', 'PSA'],
   ['Chemistry (MBA20)', 'Glucose, liver function, kidney function, electrolytes, calcium, uric acid, cholesterol, triglycerides'],
