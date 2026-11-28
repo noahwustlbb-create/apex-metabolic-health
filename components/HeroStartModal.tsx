@@ -5,6 +5,7 @@ import { motion } from 'framer-motion'
 import Link from 'next/link'
 import { programs } from '@/lib/programs'
 import { captureLead } from '@/lib/captureLead'
+import { captureAttribution, decorateUrl } from '@/lib/attribution'
 import MarketingConsent from '@/components/MarketingConsent'
 
 const DEFAULT_SIGNUP = 'https://app.apexmetabolichealth.com.au/signup'
@@ -41,7 +42,9 @@ export default function HeroStartModal({ onClose, program: initialProgram = '' }
     return () => { document.body.style.overflow = prev; window.removeEventListener('keydown', onKey) }
   }, [onClose])
 
-  const goSignup = () => { window.location.href = DEFAULT_SIGNUP }
+  const goSignup = () => {
+    window.location.href = decorateUrl(DEFAULT_SIGNUP, captureAttribution())
+  }
 
   // Carry what they already typed into the portal signup so they aren't asked
   // for the same details twice.
@@ -52,7 +55,8 @@ export default function HeroStartModal({ onClose, program: initialProgram = '' }
     if (cleanEmail) params.set('email', cleanEmail)
     if (cleanName) params.set('name', cleanName)
     const qs = params.toString()
-    window.location.href = qs ? `${DEFAULT_SIGNUP}?${qs}` : DEFAULT_SIGNUP
+    const target = qs ? `${DEFAULT_SIGNUP}?${qs}` : DEFAULT_SIGNUP
+    window.location.href = decorateUrl(target, captureAttribution())
   }
 
   const submitIntake = async (e: React.FormEvent) => {

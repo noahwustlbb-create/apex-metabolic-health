@@ -61,8 +61,8 @@ export default function HowItWorksPage() {
                 </div>
                 <div className="ip-grade" aria-hidden="true" />
                 {/* An actual example reading (Noah, 13 Nov 2026: "free test at 400 being low range"). Illustrative, not a patient. */}
-                <div className="ip-reading for-men" role="group" aria-label="Example portal reading: free testosterone 400 picomoles per litre, at the lower end of the reference range">
-                  <p className="al-k">Example reading · Free testosterone</p>
+                <div className="ip-reading for-men" role="group" aria-label="Example portal reading: core androgen marker 400 picomoles per litre, at the lower end of the reference range">
+                  <p className="al-k">Example reading · Core hormone marker</p>
                   <div className="ip-reading-v"><b>400</b><span>pmol/L</span><em className="ip-reading-flag">Lower end of range</em></div>
                   <div className="ip-bar" aria-hidden="true"><i style={{ left: '30%' }} /></div>
                   <p className="ip-bar-k"><span>Low</span><span>Reference range</span><span>High</span></p>

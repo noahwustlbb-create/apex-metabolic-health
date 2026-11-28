@@ -12,15 +12,15 @@ const ease = [0.22, 1, 0.36, 1] as const
 /** What the doctor orders. Test names only, grouped the way the report groups them. */
 // Mirrors the iMedical panels exactly (checkout, 17 Sep 2026). Change both together.
 const MEN = [
-  ['Hormones', 'Total and free testosterone, SHBG, oestradiol, LH, FSH, prolactin, progesterone, DHEA-S, cortisol'],
-  ['Growth', 'IGF-1, growth hormone'],
+  ['Hormones', 'Total and free androgen markers, SHBG, oestradiol, LH, FSH, prolactin, progesterone, DHEA-S, cortisol'],
+  ['Growth', 'IGF-1, growth markers'],
   ['Thyroid', 'TSH'],
   ['Prostate', 'PSA'],
   ['Chemistry (MBA20)', 'Glucose, liver function, kidney function, electrolytes, calcium, uric acid, cholesterol, triglycerides'],
   ['Blood and inflammation', 'Full blood count including haematocrit, hs-CRP'],
 ]
 const WOMEN = [
-  ['Hormones', 'Oestradiol, progesterone, total and free testosterone, SHBG, LH, FSH, prolactin, DHEA-S, cortisol'],
+  ['Hormones', 'Oestradiol, progesterone, total and free androgen markers, SHBG, LH, FSH, prolactin, DHEA-S, cortisol'],
   ['Thyroid', 'TSH, free T4, free T3'],
   ['Chemistry (MBA20)', 'Glucose, liver function, kidney function, electrolytes, calcium, uric acid, cholesterol, triglycerides'],
   ['Metabolic', 'HbA1c, lipase'],

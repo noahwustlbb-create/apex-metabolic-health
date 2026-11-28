@@ -139,6 +139,7 @@ const nextConfig = {
       { source: '/what-we-treat', destination: '/treatments', permanent: true },
       { source: '/our-approach', destination: '/how-it-works', permanent: true },
       { source: '/book/:slug(hormone-consult|general-consult)', destination: '/book', permanent: true },
+      { source: '/contact', destination: '/get-started', permanent: true },
     ]
   },
 }
