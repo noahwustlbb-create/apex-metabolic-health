@@ -142,12 +142,16 @@ export function decoratePortalLinks(root: ParentNode = document): number {
   return touched
 }
 
+let attributionStarted = false
+
 /** Capture on load, then keep links decorated as the app renders and navigates. */
 export function startAttribution(): void {
   if (typeof window === 'undefined') return
   captureAttribution()
   const run = () => decoratePortalLinks()
   run()
+  if (attributionStarted) return
+  attributionStarted = true
   // Client-side navigation and lazily rendered sections both add links after
   // first paint, so watch rather than running once.
   try {

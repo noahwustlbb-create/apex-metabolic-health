@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { motion } from 'framer-motion'
 import Link from 'next/link'
 import { captureLead } from '@/lib/captureLead'
+import { captureAttribution, decorateUrl } from '@/lib/attribution'
 
 const DEFAULT_SIGNUP = 'https://app.apexmetabolichealth.com.au/signup'
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/
@@ -106,8 +107,9 @@ export default function GetStartedModal({
     const base = signupUrl || DEFAULT_SIGNUP
     const sep = base.includes('?') ? '&' : '?'
     const dest = `${base}${sep}email=${encodeURIComponent(cleanEmail)}${cleanName ? `&name=${encodeURIComponent(cleanName)}` : ''}`
+    const attribution = captureAttribution()
     onClose()
-    window.location.href = dest
+    window.location.href = decorateUrl(dest, attribution)
   }
 
   // Carry what they already typed into the portal signup so they aren't asked
@@ -116,11 +118,12 @@ export default function GetStartedModal({
     const base = signupUrl || DEFAULT_SIGNUP
     const cleanEmail = email.trim()
     const cleanName = name.trim()
-    if (!cleanEmail) { onClose(); window.location.href = base; return }
+    const attribution = captureAttribution()
+    if (!cleanEmail) { onClose(); window.location.href = decorateUrl(base, attribution); return }
     const sep = base.includes('?') ? '&' : '?'
     const dest = `${base}${sep}email=${encodeURIComponent(cleanEmail)}${cleanName ? `&name=${encodeURIComponent(cleanName)}` : ''}`
     onClose()
-    window.location.href = dest
+    window.location.href = decorateUrl(dest, attribution)
   }
 
   const inputStyle: React.CSSProperties = {

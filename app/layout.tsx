@@ -4,6 +4,7 @@ import Script from 'next/script'
 import './globals.css'
 import SmoothScroll from '@/components/SmoothScroll'
 import ReferralCapture from '@/components/ReferralCapture'
+import AttributionBoot from '@/components/AttributionBoot'
 import { CLINIC_EMAIL, CLINIC_PHONE_E164 } from '@/lib/contact'
 import { SignupGateProvider } from '@/context/SignupGateContext'
 import { ThemeProvider } from '@/components/ThemeProvider'
@@ -62,7 +63,7 @@ export const metadata: Metadata = {
     'comprehensive blood test Australia',
     'medical weight loss doctor',
     'AHPRA registered telehealth',
-    'men\'s health clinic online',
+    'men\'s and women\'s health clinic online',
   ],
   openGraph: {
     title: TITLE,
@@ -169,6 +170,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip-link" href="#main-content">Skip to main content</a>
         <SmoothScroll />
         <ReferralCapture />
+        <AttributionBoot />
         <AudienceProvider>
         <ThemeProvider>
           <MotionProvider>

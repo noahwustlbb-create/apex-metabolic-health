@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/seo'
 export const metadata = pageMetadata({
   path: '/order-bloods',
   title: 'Order Blood Tests',
-  description: 'Doctor-reviewed blood panels for men and women. 23+ markers, $280 or $199 for members, collected at accredited centres across Australia.',
+  description: 'Doctor-reviewed blood panels for men and women. 23+ markers, $280 or $180 for members, collected at accredited centres across Australia.',
 })
 
 /**

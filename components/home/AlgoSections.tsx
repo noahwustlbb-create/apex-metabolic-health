@@ -277,9 +277,9 @@ const ClubIc = {
   review: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6" /><path d="M20 4v5h-5" /></svg>,
 }
 const CLUB = [
-  { k: 'Member pricing', t: 'Member rates on everything.', b: 'Panels, consults and follow-ups at the member rate, and medication at cost price with no handling fee.', ic: ClubIc.tag },
-  { k: 'Free escripts', t: 'No escript fee.', b: 'The escript release fee is included. Scripts go to our approved cGMP partner pharmacies or to your own pharmacy.', ic: ClubIc.script },
-  { k: 'Reviews', t: 'A review about every 3 months.', b: 'Follow-up bloods and a doctor review built into your plan, with nursing check-ins in between.', ic: ClubIc.review },
+  { k: 'Member pricing', t: 'Member rates on everything.', b: 'Panels, consults and follow-ups at the member rate, and you pay the pharmacy price only, with no clinic dispensing fee or clinic markups.', ic: ClubIc.tag },
+  { k: 'Free script release', t: 'No script release fee.', b: 'Script release, referrals, medical certificates and travel letters are all included.', ic: ClubIc.script },
+  { k: 'Ongoing care', t: 'Admin, nursing and clarity calls.', b: 'Admin and nursing team included, non-scripted clarity calls with doctors, and reviews about every 3 months.', ic: ClubIc.review },
 ]
 export function HomeClub() {
   // Noah, 13 Nov 2026: "push the apex membership", AlgoRx's "Join The Performance Club." band (IMG_2196-2198).

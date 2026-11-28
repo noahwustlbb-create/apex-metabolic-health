@@ -69,7 +69,7 @@ export const hormoneOptimisationConfig: ProgramPageConfig = {
   ],
 
   testimonials: [
-    { name: 'Marcus T.', date: 'March 2025', highlight: 'Having a doctor actually investigate my free testosterone properly was completely different', full: 'Having a doctor actually investigate my free testosterone properly was completely different to anything I\'d experienced with a GP. The process was thorough and they actually explained every marker.' },
+    { name: 'Marcus T.', date: 'March 2025', highlight: 'Having a doctor actually investigate my hormone markers properly was completely different', full: 'Having a doctor actually investigate my hormone markers properly was completely different to anything I\'d experienced with a GP. The process was thorough and they actually explained every marker.' },
     { name: 'James W.', date: 'January 2025', highlight: 'The intake was more thorough than any GP appointment I\'ve had', full: 'The intake was more thorough than any GP appointment I\'ve had. They actually read what I submitted. The consultation was well-prepared and focused.' },
     { name: 'Daniel R.', date: 'April 2025', highlight: 'Professional, efficient, and they actually explained my results', full: 'Professional, efficient, and they actually explained my results in a way that made sense. First time I understood what my blood work meant beyond "in range" or "out of range."' },
   ],

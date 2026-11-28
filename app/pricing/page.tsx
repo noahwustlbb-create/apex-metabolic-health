@@ -14,22 +14,18 @@ import Link from 'next/link'
  * with mono line items and one big total -> every fee side by side -> "Before
  * you start" as the numbered FAQ accordion -> photo CTA band.
  *
- * Every figure is the live pricing data (Noah, 11 Nov 2026): bloods $280 /
- * $199 member, follow-ups $180 / $139, hormone consult $275 / $199, general
- * consult $199 / $125 (Noah, 13 Nov 2026), escript fee $155, AHI fee from $50 averaging $350 to
- * $650 per partner-pharmacy order, membership $99 a month. The consult the
- * portal calls "Peptide / General Consult" is shown as "Program consult" (Noah, 12 Nov 2026: rename)
- * here: no medicine classes on the site (brand platform, open item).
+ * Every figure matches Noah's 28 Nov 2026 official price list: initial blood
+ * referral $280 / $180 member, follow-up blood referral $180 / $139 member,
+ * hormone consultation $275 / $199 member, protocol consultation $199 / $125
+ * member, script release fee $155 (free for members), clinic dispensing fee
+ * averaging $350 to $650 per invoice (waived for members: pharmacy price only,
+ * no clinic dispensing fee or clinic markups), travel letters, referrals and
+ * medical certificates $25 each (free for members), membership $99 a month.
  * Medication is never included in a total: it depends on what, if anything,
  * a doctor prescribes. Private clinic, no Medicare rebate.
  *
  * 15 Nov 2026 clean-up (Noah, after comparing BIOV8's programs page: "a lot
- * cleaner"; COMPARE.md section A, changes 1 to 8). Layout and density only:
- * every price, line item, total and the fine print under it is word for word.
- * Panel card straight under the hero with its price on the first phone screen,
- * trust chips after it, the two coming-soon panels in one card, a two-column
- * fee table on phones, one type scale (styles/inner.css .pr-page), and the FAQ
- * cut to 7 (the four other answers stay on /faqs).
+ * cleaner"; COMPARE.md section A, changes 1 to 8). Layout and density only.
  */
 
 type Line = { k: string; v: string }
@@ -39,71 +35,81 @@ const PATHS: Path[] = [
   {
     id: 'single', name: 'Script only', who: 'You want a doctor’s script and will fill it at any pharmacy.',
     lines: [
-      { k: 'Blood panel', v: '$280' },
-      { k: 'Program consult', v: '$199' },
-      { k: 'Escript fee', v: '$155' },
+      { k: 'Initial blood referral', v: '$280' },
+      { k: 'Protocol consultation', v: '$199' },
+      { k: 'Script release fee', v: '$155' },
     ],
     total: { k: 'First 3 months, before medication', v: '$634' },
-    then: 'With the hormone consult ($275) instead: $710. Plus the medication itself at your pharmacy’s price. Most pharmacies add their own mark-up.',
+    then: 'With the hormone consultation ($275) instead: $710. Plus the medication itself at your pharmacy’s price. Travel letters, referrals and medical certificates are $25 each.',
     cta: { label: 'Create your free account', href: START_HREF },
   },
   {
-    id: 'partner', name: 'Partner pharmacy', who: 'You want medication with no mark-up and to pay per order.',
+    id: 'partner', name: 'Non-member', who: 'No monthly membership. Pay standard rates per consult, panel and invoice.',
     lines: [
-      { k: 'Blood panel', v: '$280' },
-      { k: 'Program consult', v: '$199' },
-      { k: 'Each order: AHI fee, on average', v: '$350 to $650' },
-      { k: 'Each order: escript fee', v: '$155' },
+      { k: 'Initial blood referral', v: '$280' },
+      { k: 'Protocol consultation', v: '$199' },
+      { k: 'Clinic dispensing fee, on average', v: '$350 to $650' },
+      { k: 'Script release fee', v: '$155' },
     ],
-    total: { k: 'First 3 months, one order', v: '$984 to $1,284' },
-    then: 'Plus the medication at the pharmacy’s cost, with no mark-up. The AHI fee (admin, handling and infrastructure) starts from $50. Each further order adds the AHI fee and the escript fee again.',
+    total: { k: 'First 3 months, one invoice', v: '$984 to $1,284' },
+    then: 'Pharmacy price plus a clinic dispensing fee (on average $350 to $650 per invoice). Follow-up blood referrals are $180, hormone consultations $275, and travel letters, referrals and medical certificates are $25 each.',
     cta: { label: 'Create your free account', href: START_HREF },
   },
   {
-    id: 'member', tag: 'Most included', name: 'Apex member', who: 'You want ongoing care with the fees included. Pause or cancel from your account.', featured: true,
+    id: 'member', tag: 'Most included', name: 'Apex member', who: 'Ongoing care with member rates, pharmacy-only medication pricing and admin and nursing support included. Pause or cancel from your account.', featured: true,
     lines: [
-      { k: 'Blood panel, member rate', v: '$199' },
-      { k: 'Program consult, members', v: '$125' },
+      { k: 'Initial blood referral, member rate', v: '$180' },
+      { k: 'Protocol consultation, member rate', v: '$125' },
       { k: 'Membership, 3 x $99', v: '$297' },
-      { k: 'AHI fee and escript fee', v: 'Included' },
+      { k: 'Clinic dispensing fee and script release', v: 'Included' },
     ],
-    total: { k: 'First 3 months', v: '$621' },
-    then: 'Assumes you join before your first panel: member rates apply from the day you join. Plus the medication at cost price. Follow-up panels are $139 for members.',
+    total: { k: 'First 3 months', v: '$602' },
+    then: 'Assumes you join before your first panel: member rates apply from the day you join. You pay the pharmacy price only, with no clinic dispensing fee or clinic markups (saving on average $350 to $650 per invoice). Follow-up blood referrals are $139 for members.',
     cta: { label: 'Join as a member', href: PORTAL_MEMBERSHIP },
   },
 ]
 
-// Every fee, side by side (the live comparison table, same numbers).
+// Every fee, side by side (Noah's 28 Nov 2026 official price list).
 const FEES: { label: string; single: string; partner: string; member: string }[] = [
-  { label: 'Initial blood referral', single: '$280', partner: '$280', member: '$199' },
+  { label: 'Initial blood referral', single: '$280', partner: '$280', member: '$180' },
   { label: 'Follow-up blood referral', single: '$180', partner: '$180', member: '$139' },
   { label: 'Hormone consultation', single: '$275', partner: '$275', member: '$199' },
-  { label: 'Program consult', single: '$199', partner: '$199', member: '$125' },
+  { label: 'Protocol consultation', single: '$199', partner: '$199', member: '$125' },
   { label: 'Monthly membership', single: 'None', partner: 'None', member: '$99 a month' },
-  { label: 'Medication', single: 'Pharmacy price', partner: 'No mark-up', member: 'Cost price' },
-  { label: 'AHI fee per order', single: 'None', partner: 'From $50, avg $350 to $650', member: 'Included' },
-  { label: 'Escript release fee', single: '$155', partner: '$155', member: 'Free' },
-  { label: 'Referrals and certificates', single: '$25 each', partner: '$25 each', member: 'Free' },
+  { label: 'Medication', single: 'Pharmacy price', partner: 'Pharmacy price + clinic dispensing fee (avg $350 to $650/invoice)', member: 'Pharmacy price only, no clinic dispensing fee or clinic markups' },
+  { label: 'Script release fee', single: '$155', partner: '$155', member: 'Free' },
+  { label: 'Travel letters, referrals & medical certificates', single: '$25 each', partner: '$25 each', member: 'Free' },
+  { label: 'Admin, nursing team & clarity calls', single: 'Standard', partner: 'Standard', member: 'Included (non-scripted clarity calls with doctors)' },
   { label: 'Health-system score history', single: 'Latest two', partner: 'Latest two', member: 'Every panel' },
   { label: 'Ask about your results', single: '5 a month', partner: '5 a month', member: 'Unlimited' },
   { label: 'Your plan and GP summary', single: 'Included', partner: 'Included', member: 'Included' },
 ]
 const COLS = [
   { id: 'single', name: 'Script only' },
-  { id: 'partner', name: 'Partner pharmacy' },
+  { id: 'partner', name: 'Non-member' },
   { id: 'member', name: 'Apex member' },
 ] as const
+
+const SAVINGS_6M: Line[] = [
+  { k: '3 consultations ($76 saved each)', v: '$228' },
+  { k: '1 initial blood referral ($280 vs $180)', v: '$100' },
+  { k: '2 follow-up blood referrals ($180 vs $139)', v: '$82' },
+  { k: 'Clinic dispensing fees avoided (2 to 6 invoices at $350)', v: '$700 to $2,100' },
+  { k: 'Script release fees avoided (2 x $155)', v: '$310' },
+  { k: 'Gross 6-month savings', v: '$1,420 to $2,820' },
+  { k: 'Less 6 months membership (6 x $99)', v: '-$594' },
+]
 
 // Pricing FAQ (Noah, 15 Nov 2026: 11 rows to 7). These four leave /pricing only; they stay on /faqs.
 const NOT_ON_PRICING = ['Can I cancel the membership?', 'What if I change my mind?', 'Where are my bloods taken?', 'What about side effects?']
 
 const PRICING_FAQS: Faq[] = [
   { q: 'Is there a lock-in contract?', a: 'No. Pause or cancel your membership from your account. Clinical reviews happen about every 3 months. That is a clinical schedule, not a commercial one.' },
-  { q: 'What does the membership fee cover?', a: 'The $99 a month membership covers: medication at cost price, no AHI fee and no escript fee on partner-pharmacy orders, member rates on every blood panel and consult, nursing check-ins, and priority clinical support between reviews.' },
+  { q: 'What does the membership fee cover?', a: 'The $99 a month membership covers: member rates on every blood panel and consultation, pharmacy price only on medication with no clinic dispensing fee or clinic markups (saving on average $350 to $650 per invoice), free script release, free referrals, medical certificates and travel letters, admin and nursing team support, and non-scripted clarity calls with doctors.' },
   { q: 'When does membership activate?', a: 'The day you join, from your account. You can join before your first blood panel and consult, and member rates apply to anything you book after joining.' },
-  { q: 'Are there any hidden fees?', a: 'No. Every fee is on this page before you start, including the AHI fee on partner-pharmacy orders. No discovery call fees and no bundled packages.' },
+  { q: 'Are there any hidden fees?', a: 'No. Every fee is on this page before you start, including the clinic dispensing fee for non-members. No discovery call fees and no bundled packages.' },
   { q: 'What is your refund policy?', a: <>Not happy after your consult? Contact us and we refund the consult fee, less a $50 admin fee. Cancel at least 4 hours before your appointment for a full refund. Blood panel referrals are not refundable once issued, and medication invoices once dispensed. None of this limits your rights under the Australian Consumer Law. Full details are in our <Link href="/terms">terms</Link>.</> },
-  { q: 'What else should I know before I pay?', a: 'Prices may change over time. Every medication invoice includes the AHI fee (for members it is covered by the membership). Prescription fees are paid before your script is issued. A consult does not guarantee a prescription: your doctor only prescribes where it is clinically appropriate.' },
+  { q: 'What else should I know before I pay?', a: 'Prices may change over time. For non-members, medication invoices include a clinic dispensing fee (on average $350 to $650 per invoice); for Apex members, you pay the pharmacy price only with no clinic dispensing fee or clinic markups. Prescription fees are paid before your script is issued. A consult does not guarantee a prescription: your doctor only prescribes where it is clinically appropriate.' },
 ]
 
 export default function PricingPage() {
@@ -145,13 +151,13 @@ export default function PricingPage() {
                 </li>
               ))}
             </ul>
-            <p className="al-k" style={{ marginTop: 20 }}>Totals use the general consult. Every path starts with one panel and one doctor read. Apex is a private clinic: no Medicare rebate.</p>
+            <p className="al-k" style={{ marginTop: 20 }}>Totals use the protocol consultation. Every path starts with one panel and one doctor read. Apex is a private clinic: no Medicare rebate.</p>
           </div>
         </section>
 
         <section className="al-sec" aria-labelledby="pr-fees">
           <div className="container-x">
-            <Head id="pr-fees" kicker="Every fee" title="Side by side." cap={['Script only', 'Partner pharmacy', 'Apex member']} />
+            <Head id="pr-fees" kicker="Every fee" title="Side by side." cap={['Script only', 'Non-member', 'Apex member']} />
             <div className="al-card ip-fees ip-fees-d">
               <table className="ip-table">
                 <thead>
@@ -170,14 +176,14 @@ export default function PricingPage() {
                 </tbody>
               </table>
             </div>
-            {/* Phones: two columns. Script only and Partner pharmacy share "Standard" where they match;
+            {/* Phones: two columns. Script only and Non-member share "Non-member" where they match;
                 the rows where they differ keep both values, each labelled. */}
             <div className="al-card ip-fees ip-fees-m">
               <table className="ip-t2">
                 <thead>
                   <tr>
                     <th scope="col"><span className="al-k">Fee</span></th>
-                    <th scope="col"><span className="al-k">Standard</span><span className="ip-t2-sub">Script only and Partner pharmacy</span></th>
+                    <th scope="col"><span className="al-k">Non-member</span><span className="ip-t2-sub">Script only and standard care</span></th>
                     <th scope="col"><span className="al-k">Member</span></th>
                   </tr>
                 </thead>
@@ -190,7 +196,7 @@ export default function PricingPage() {
                       ) : (
                         <td>
                           <span className="ip-t2-pair"><span className="ip-t2-k">Script only</span>{f.single}</span>
-                          <span className="ip-t2-pair"><span className="ip-t2-k">Partner pharmacy</span>{f.partner}</span>
+                          <span className="ip-t2-pair"><span className="ip-t2-k">Non-member</span>{f.partner}</span>
                         </td>
                       )}
                       <td>{f.member}</td>
@@ -200,6 +206,26 @@ export default function PricingPage() {
               </table>
             </div>
             <p className="al-k" style={{ marginTop: 20 }}>Join from your account at any time, including before your first consult. Member rates apply to anything you book after you join.</p>
+          </div>
+        </section>
+
+        <section className="al-sec" aria-labelledby="pr-savings">
+          <div className="container-x">
+            <Head id="pr-savings" kicker="6-month savings example" title="How membership pays for itself." cap={['Member vs non-member', 'Illustrative 6-month cycle', 'No lock-in']} />
+            <div className="al-card ip-path" data-featured="true" style={{ maxWidth: 680 }}>
+              <span className="ip-path-tag">6-month example</span>
+              <h3>Apex member vs non-member</h3>
+              <p className="ip-path-who">Based on 3 consultations, 1 initial blood referral, 2 follow-up blood referrals, 2 script releases, and 2 to 6 medication invoices over 6 months.</p>
+              <ul className="ip-lines" role="list">
+                {SAVINGS_6M.map(l => <li key={l.k}><span>{l.k}</span><b>{l.v}</b></li>)}
+              </ul>
+              <div className="ip-total">
+                <p className="ip-total-k">Estimated net 6-month savings</p>
+                <p className="ip-total-v">$826 to $2,226</p>
+                <p className="ip-total-then">Equivalent to $138 to $371 saved per month after the $99/month membership fee. Actual savings depend on what, if anything, your doctor prescribes.</p>
+              </div>
+              <Link href={PORTAL_MEMBERSHIP} className="al-pill">Join as a member <Arrow /></Link>
+            </div>
           </div>
         </section>
 
