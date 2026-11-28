@@ -15,7 +15,7 @@ import Link from 'next/link'
  * you start" as the numbered FAQ accordion -> photo CTA band.
  *
  * Every figure matches Noah's 28 Nov 2026 official price list: initial blood
- * referral $280 / $180 member, follow-up blood referral $180 / $139 member,
+ * referral $280 / $199 member, follow-up blood referral $180 / $139 member,
  * hormone consultation $275 / $199 member, protocol consultation $199 / $125
  * member, script release fee $155 (free for members), clinic dispensing fee
  * averaging $350 to $650 per invoice (waived for members: pharmacy price only,
@@ -58,12 +58,12 @@ const PATHS: Path[] = [
   {
     id: 'member', tag: 'Most included', name: 'Apex member', who: 'Ongoing care with member rates. You pay the pharmacy price, and the clinic dispensing fee and script release fee are included, with admin and nursing support. Pause or cancel from your account.', featured: true,
     lines: [
-      { k: 'Initial blood referral, member rate', v: '$180' },
+      { k: 'Initial blood referral, member rate', v: '$199' },
       { k: 'Protocol consultation, member rate', v: '$125' },
       { k: 'Membership, 3 x $99', v: '$297' },
       { k: 'Clinic dispensing fee and script release', v: 'Included' },
     ],
-    total: { k: 'First 3 months', v: '$602' },
+    total: { k: 'First 3 months', v: '$621' },
     then: 'Assumes you join before your first panel: member rates apply from the day you join. You pay the pharmacy price. The clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee are included. Follow-up blood referrals are $139 for members.',
     cta: { label: 'Join as a member', href: PORTAL_MEMBERSHIP },
   },
@@ -71,7 +71,7 @@ const PATHS: Path[] = [
 
 // Every fee, side by side (Noah's 28 Nov 2026 official price list).
 const FEES: { label: string; single: string; partner: string; member: string }[] = [
-  { label: 'Initial blood referral', single: '$280', partner: '$280', member: '$180' },
+  { label: 'Initial blood referral', single: '$280', partner: '$280', member: '$199' },
   { label: 'Follow-up blood referral', single: '$180', partner: '$180', member: '$139' },
   { label: 'Hormone consultation', single: '$275', partner: '$275', member: '$199' },
   { label: 'Protocol consultation', single: '$199', partner: '$199', member: '$125' },
@@ -93,11 +93,11 @@ const COLS = [
 
 const SAVINGS_6M: Line[] = [
   { k: '3 consultations ($76 saved each)', v: '$228' },
-  { k: '1 initial blood referral ($280 vs $180)', v: '$100' },
+  { k: '1 initial blood referral ($280 vs $199)', v: '$81' },
   { k: '2 follow-up blood referrals ($180 vs $139)', v: '$82' },
   { k: 'Clinic dispensing fees avoided (2 to 6 invoices at $350)', v: '$700 to $2,100' },
   { k: 'Script release fees avoided (2 x $155)', v: '$310' },
-  { k: 'Gross 6-month savings', v: '$1,420 to $2,820' },
+  { k: 'Gross 6-month savings', v: '$1,401 to $2,801' },
   { k: 'Less 6 months membership (6 x $99)', v: '-$594' },
 ]
 
@@ -222,8 +222,8 @@ export default function PricingPage() {
               </ul>
               <div className="ip-total">
                 <p className="ip-total-k">Estimated net 6-month savings</p>
-                <p className="ip-total-v">$826 to $2,226</p>
-                <p className="ip-total-then">Equivalent to $138 to $371 saved per month after the $99/month membership fee. Actual savings depend on what, if anything, your doctor prescribes.</p>
+                <p className="ip-total-v">$807 to $2,207</p>
+                <p className="ip-total-then">Equivalent to $135 to $368 saved per month after the $99/month membership fee. Actual savings depend on what, if anything, your doctor prescribes.</p>
               </div>
               <Link href={PORTAL_MEMBERSHIP} className="al-pill">Join as a member <Arrow /></Link>
             </div>

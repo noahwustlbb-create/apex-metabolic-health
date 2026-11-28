@@ -1,7 +1,7 @@
 // Blood panels shown on /order-bloods (AlgoRx "Core Health Panels" layout, Noah 12 Nov 2026).
 //
 // Truth only. Every fact here has a source:
-//   Price $280, members $180, men and women: app/pricing/page.tsx ("Initial Blood Referral")
+//   Price $280, members $199, men and women: app/pricing/page.tsx ("Initial Blood Referral")
 //     and the portal's api/_bloodPrices.ts PRICE_CENTS.full (Noah, 11 Nov 2026).
 //   "23+ markers": the site's standing claim (app/programs/pathology/page.tsx, components/home/Hero.tsx).
 //   Body systems: the portal's src/lib/pathology.ts APEX_PANELS, read from the live iMedical
@@ -42,7 +42,7 @@ const LIVE = {
   live: true,
   markers: '23+ markers',
   price: '$280',
-  memberChip: 'Members $180',
+  memberChip: 'Members $199',
   orderHref: PORTAL_ORDER_BLOODS,
   learnHref: '/programs/pathology',
 } as const

@@ -3,7 +3,7 @@ import type { ProgramPageConfig } from '@/components/ProgramPageTemplate'
 const STANDARD_STEPS: ProgramPageConfig['processSteps'] = [
   { title: 'Create your account', body: 'Register at app.apexmetabolichealth.com.au in under two minutes. No GP referral required.', time: '2 MIN' },
   { title: 'Complete pathology testing', body: 'We issue your referral electronically. Attend an accredited collection centre near you.', time: '45 MIN' },
-  { title: 'Telehealth consultation', body: 'Your AHPRA-registered doctor reviews your results with you and, if treatment is suitable, builds a plan around them.', time: '45 to 60 MIN' },
+  { title: 'Telehealth consultation', body: 'Your AHPRA-registered doctor reviews your results with you and, if treatment is suitable, builds a plan around them.', time: '30 MIN' },
   { title: 'Ongoing clinical care', body: 'Protocol dispensed discreetly via approved cGMP partner pharmacies, Australia-wide. 3-monthly reviews built in from day one.', time: 'ONGOING' },
 ]
 
@@ -222,7 +222,7 @@ export const hairRestorationConfig: ProgramPageConfig = {
   processSteps: [
     { title: 'Create your account', body: 'Register in under two minutes. No GP referral required.', time: '2 MIN' },
     { title: 'Complete pathology testing', body: 'Hormone-focused blood panel at a collection centre near you. Most results back in about 48 hours.', time: '30 MIN' },
-    { title: 'Doctor consultation', body: 'Your AHPRA-registered doctor reviews your panel and builds a protocol specifically around your hormonal profile.', time: '45 MIN' },
+    { title: 'Doctor consultation', body: 'Your AHPRA-registered doctor reviews your panel and builds a protocol specifically around your hormonal profile.', time: '30 MIN' },
     { title: 'Protocol dispatched', body: 'Your treatment dispensed discreetly via approved cGMP partner pharmacies, Australia-wide. Clinical reviews every 3 to 6 months.', time: 'ONGOING' },
   ],
 
@@ -377,7 +377,7 @@ export const pathologyConfig: ProgramPageConfig = {
   processSteps: [
     { title: 'Create your account', body: 'Register in under two minutes. Your doctor referral issued the same business day.', time: '2 MIN' },
     { title: 'Collect your bloods', body: 'Attend any accredited collection centre near you. Most tests require a fasted morning sample.', time: '30 MIN' },
-    { title: 'Doctor review', body: 'Your AHPRA-registered doctor reviews every marker in the context of your health history and goals, not just against reference ranges.', time: '45 MIN' },
+    { title: 'Doctor review', body: 'Your AHPRA-registered doctor reviews every marker in the context of your health history and goals, not just against reference ranges.', time: '30 MIN' },
     { title: 'Your results explained', body: 'Full interpretation of your results with specific recommendations. Follow-up pathway if any markers require clinical attention.', time: 'SAME DAY' },
   ],
 
@@ -508,7 +508,7 @@ export const skinRegenerationConfig: ProgramPageConfig = {
   processSteps: [
     { title: 'Create your account', body: 'Register in under two minutes. No GP referral required.', time: '2 MIN' },
     { title: 'Complete pathology testing', body: 'Hormone and skin-relevant blood panel at a collection centre near you. Most results back in about 48 hours.', time: '30 MIN' },
-    { title: 'Doctor consultation', body: 'Your doctor reviews your panel and skin health history to build a protocol addressing your specific biological drivers.', time: '45 MIN' },
+    { title: 'Doctor consultation', body: 'Your doctor reviews your panel and skin health history to build a protocol addressing your specific biological drivers.', time: '30 MIN' },
     { title: 'Protocol dispatched', body: 'Treatment dispensed discreetly via approved cGMP partner pharmacies, with regular clinical reviews.', time: 'ONGOING' },
   ],
 

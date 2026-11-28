@@ -8,7 +8,7 @@ import ImageryNote from '@/components/ImageryNote'
 /**
  * /membership in the AlgoRx "Performance Club" treatment (12 Nov 2026), Apex's
  * own model: no points, no tiers. Dark photo hero (no price on the first
- * screen) -> three bordered dark cards (member pricing, free escripts, reviews
+ * screen) -> three bordered dark cards (member pricing, free script release, reviews
  * about every 3 months) -> the one tier card, Apex Member $99 a month, on a
  * texture, with what's included as ticks -> FAQ accordion -> CTA to the portal
  * membership page (lib/portal.ts). Facts from the live pricing data; no
@@ -22,13 +22,13 @@ const Ic = {
 }
 
 const CARDS = [
-  { k: 'Member pricing', t: 'Member rates on everything.', b: 'Initial blood referral at $180 instead of $280, follow-ups at $139, consults at the member rate. You pay the pharmacy price. The clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee are included.', ic: Ic.tag },
+  { k: 'Member pricing', t: 'Member rates on everything.', b: 'Initial blood referral at $199 instead of $280, follow-ups at $139, consults at the member rate. You pay the pharmacy price. The clinic dispensing fee (on average $350 to $650 per invoice) and the $155 script release fee are included.', ic: Ic.tag },
   { k: 'Free script release', t: 'No script release fee.', b: 'The $155 script release fee is included, along with free referrals, medical certificates and travel letters.', ic: Ic.script },
   { k: 'Ongoing care', t: 'Admin, nursing and clarity calls.', b: 'Admin and nursing team support included, plus non-scripted clarity calls with doctors and reviews about every 3 months.', ic: Ic.review },
 ]
 
 const TICKS = [
-  'Initial blood referral $180, follow-up blood referral $139',
+  'Initial blood referral $199, follow-up blood referral $139',
   'Hormone consultation $199, protocol consultation $125',
   'Pharmacy price. Clinic dispensing fee included (on average $350 to $650 per invoice)',
   'Script release fee included ($155), plus referrals, medical certificates and travel letters',
