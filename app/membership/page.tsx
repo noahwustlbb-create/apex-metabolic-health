@@ -22,7 +22,7 @@ const Ic = {
 }
 
 const CARDS = [
-  { k: 'Member pricing', t: 'Member rates on everything.', b: 'Your first panel at $199 instead of $280, follow-ups at $139, consults at the member rate, and medication at cost price with no AHI fee.', ic: Ic.tag },
+  { k: 'Member pricing', t: 'Member rates on everything.', b: 'Your first panel at $199 instead of $280, follow-ups at $139, consults at the member rate, and medication at the pharmacy cost price. The AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee are included.', ic: Ic.tag },
   { k: 'Free escripts', t: 'No escript fee.', b: 'The $155 escript release fee is included. Scripts go to our approved cGMP partner pharmacies or to your own pharmacy (not NSW).', ic: Ic.script },
   { k: 'Reviews', t: 'A review about every 3 months.', b: 'Follow-up bloods and a doctor review built into your plan, with nursing check-ins every 6 to 8 weeks in between.', ic: Ic.review },
 ]
@@ -30,8 +30,8 @@ const CARDS = [
 const TICKS = [
   'First blood panel $199, follow-ups $139',
   'Program consult $125, hormone consult $199',
-  'Medication at cost price, no AHI fee per order',
-  'Escript fee included',
+  'Medication at pharmacy cost. AHI fee included (on average $350 to $650 per order, from $50)',
+  'Escript fee included ($155)',
   'Referrals, medical certificates, health summaries and travel letters included',
   'Pause or cancel from your account, no lock-in',
 ]
@@ -48,7 +48,7 @@ const INCLUDED = [
 const FAQS: Faq[] = [
   { q: 'Can I cancel the membership?', a: 'Yes. Membership is month to month with no lock-in contract. Pause or cancel from your account.' },
   { q: 'When does membership activate?', a: 'The day you join, from your account. You can join before your first blood panel and consult, and member rates apply to anything you book after joining.' },
-  { q: 'What does the fee cover?', a: 'Medication at cost price with no AHI fee and no escript fee on partner-pharmacy orders, member rates on every panel and consult, nursing check-ins, referrals and certificates, and priority support between reviews.' },
+  { q: 'What does the fee cover?', a: 'Medication at the pharmacy cost price, with the AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee included on partner-pharmacy orders, member rates on every panel and consult, nursing check-ins, referrals and certificates, and priority support between reviews.' },
   { q: 'Do I have to be a member to be treated?', a: <>No. You can pay per consult and fill scripts at any pharmacy, or use our partner pharmacy and pay per order. Membership is the path with the fees included. The three paths are added up on the <Link href="/pricing">pricing page</Link>.</> },
   { q: 'Does membership guarantee a prescription?', a: 'No. A doctor only prescribes where it is clinically appropriate, member or not. Membership changes what you pay, never what a doctor decides.' },
   { q: 'Can I claim it on Medicare?', a: 'No. Apex is a fully private clinic, so there is no Medicare rebate on membership, consults or bloods.' },
@@ -62,7 +62,7 @@ export default function MembershipPage() {
         <InnerHero
           kicker="Membership"
           title="Ongoing care, one monthly fee."
-          lead="Apex Member: member rates on every panel and consult, medication at cost, free escripts, and a doctor review about every 3 months. Pause or cancel from your account."
+          lead="Apex Member: member rates on every panel and consult, medication at pharmacy cost with the AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee included, and a doctor review about every 3 months. Pause or cancel from your account."
           cap={['No lock-in', 'Member rates from day one', 'Cancel from your account']}
           photo={SHOTS.benchDusk}
           ctaLabel="Join as a member"

@@ -48,7 +48,7 @@ const PATHS: Path[] = [
     cta: { label: 'Create your free account', href: START_HREF },
   },
   {
-    id: 'partner', name: 'Partner pharmacy', who: 'You want medication with no mark-up and to pay per order.',
+    id: 'partner', name: 'Partner pharmacy', who: 'You want the medication at the pharmacy cost price, paid per order, plus the AHI fee (on average $350 to $650, from $50) and the $155 escript fee.',
     lines: [
       { k: 'Blood panel', v: '$280' },
       { k: 'Program consult', v: '$199' },
@@ -56,7 +56,7 @@ const PATHS: Path[] = [
       { k: 'Each order: escript fee', v: '$155' },
     ],
     total: { k: 'First 3 months, one order', v: '$984 to $1,284' },
-    then: 'Plus the medication at the pharmacy’s cost, with no mark-up. The AHI fee (admin, handling and infrastructure) starts from $50. Each further order adds the AHI fee and the escript fee again.',
+    then: 'The medication itself is at the pharmacy’s cost, with no pharmacy mark-up on that medication. The AHI fee (admin, handling and infrastructure) starts from $50 and is on average $350 to $650 per order, and each order also adds the $155 escript fee. Each further order adds both again.',
     cta: { label: 'Create your free account', href: START_HREF },
   },
   {
@@ -68,7 +68,7 @@ const PATHS: Path[] = [
       { k: 'AHI fee and escript fee', v: 'Included' },
     ],
     total: { k: 'First 3 months', v: '$621' },
-    then: 'Assumes you join before your first panel: member rates apply from the day you join. Plus the medication at cost price. Follow-up panels are $139 for members.',
+    then: 'Assumes you join before your first panel: member rates apply from the day you join. Medication is at the pharmacy cost price. The AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee are included. Follow-up panels are $139 for members.',
     cta: { label: 'Join as a member', href: PORTAL_MEMBERSHIP },
   },
 ]
@@ -80,7 +80,7 @@ const FEES: { label: string; single: string; partner: string; member: string }[]
   { label: 'Hormone consultation', single: '$275', partner: '$275', member: '$199' },
   { label: 'Program consult', single: '$199', partner: '$199', member: '$125' },
   { label: 'Monthly membership', single: 'None', partner: 'None', member: '$99 a month' },
-  { label: 'Medication', single: 'Pharmacy price', partner: 'No mark-up', member: 'Cost price' },
+  { label: 'Medication', single: 'Pharmacy price', partner: 'Cost, plus AHI and escript', member: 'Cost. AHI and escript included' },
   { label: 'AHI fee per order', single: 'None', partner: 'From $50, avg $350 to $650', member: 'Included' },
   { label: 'Escript release fee', single: '$155', partner: '$155', member: 'Free' },
   { label: 'Referrals and certificates', single: '$25 each', partner: '$25 each', member: 'Free' },
@@ -99,9 +99,9 @@ const NOT_ON_PRICING = ['Can I cancel the membership?', 'What if I change my min
 
 const PRICING_FAQS: Faq[] = [
   { q: 'Is there a lock-in contract?', a: 'No. Pause or cancel your membership from your account. Clinical reviews happen about every 3 months. That is a clinical schedule, not a commercial one.' },
-  { q: 'What does the membership fee cover?', a: 'The $99 a month membership covers: medication at cost price, no AHI fee and no escript fee on partner-pharmacy orders, member rates on every blood panel and consult, nursing check-ins, and priority clinical support between reviews.' },
+  { q: 'What does the membership fee cover?', a: 'The $99 a month membership covers medication at the pharmacy cost price, with the AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee included on partner-pharmacy orders, member rates on every blood panel and consult, nursing check-ins, and priority clinical support between reviews.' },
   { q: 'When does membership activate?', a: 'The day you join, from your account. You can join before your first blood panel and consult, and member rates apply to anything you book after joining.' },
-  { q: 'Are there any hidden fees?', a: 'No. Every fee is on this page before you start, including the AHI fee on partner-pharmacy orders. No discovery call fees and no bundled packages.' },
+  { q: 'Are there any hidden fees?', a: 'Every fee is on this page before you start. On partner-pharmacy orders the AHI fee is on average $350 to $650 per order, from $50, and the escript fee is $155. Members have those two fees included. No discovery call fees and no bundled packages.' },
   { q: 'What is your refund policy?', a: <>Not happy after your consult? Contact us and we refund the consult fee, less a $50 admin fee. Cancel at least 4 hours before your appointment for a full refund. Blood panel referrals are not refundable once issued, and medication invoices once dispensed. None of this limits your rights under the Australian Consumer Law. Full details are in our <Link href="/terms">terms</Link>.</> },
   { q: 'What else should I know before I pay?', a: 'Prices may change over time. Every medication invoice includes the AHI fee (for members it is covered by the membership). Prescription fees are paid before your script is issued. A consult does not guarantee a prescription: your doctor only prescribes where it is clinically appropriate.' },
 ]
@@ -116,8 +116,8 @@ export default function PricingPage() {
         <InnerHero
           kicker="Pricing"
           title="What it costs, added up."
-          lead="Every fee is on this page before you start. One blood panel, a doctor who reads it with you, and three ways to be treated. Private clinic, no Medicare rebate."
-          cap={['No hidden fees', 'No lock-in', 'Member rates from day one']}
+          lead="Every fee is on this page before you start, including the AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee on partner-pharmacy orders. One blood panel, a doctor who reads it with you, and three ways to be treated. Private clinic, no Medicare rebate."
+          cap={['Fees listed here', 'No lock-in', 'Member rates from day one']}
           sidePhoto={SHOTS.kitchenMan}
         />
         <CoreHealthPanels variant="pricing" />

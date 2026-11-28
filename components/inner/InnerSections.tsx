@@ -189,7 +189,7 @@ export const PRINCIPLES = [
   { k: 'Measure', t: 'Measure.', b: 'Nothing starts without bloods. Every plan begins with your own numbers.' },
   { k: 'Assess', t: 'Assess.', b: 'A doctor reads every result. Results land in the system automatically and are reviewed before you see them.' },
   { k: 'Optimise', t: 'Optimise.', b: 'Normal isn’t optimal. The plan aims for where you perform best, not just inside the reference range.' },
-  { k: 'Doctor-led', t: 'Doctor-led specialists.', b: 'Every plan is set by an AHPRA-registered doctor who works in hormone and metabolic health.' },
+  { k: 'Doctor-led', t: 'Doctor-led care.', b: 'Every plan is set by an AHPRA-registered doctor who works in hormone and metabolic health.' },
 ]
 export function WhyApex({ id = 'ip-why' }: { id?: string }) {
   return (

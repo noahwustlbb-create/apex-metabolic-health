@@ -68,11 +68,6 @@ export const hormoneOptimisationConfig: ProgramPageConfig = {
     { title: 'Mood and drive', body: 'Low drive, flat mood and irritability can have a hormonal component. Your doctor reviews your markers and history together before suggesting anything.' },
   ],
 
-  testimonials: [
-    { name: 'Marcus T.', date: 'March 2025', highlight: 'Having a doctor actually investigate my free testosterone properly was completely different', full: 'Having a doctor actually investigate my free testosterone properly was completely different to anything I\'d experienced with a GP. The process was thorough and they actually explained every marker.' },
-    { name: 'James W.', date: 'January 2025', highlight: 'The intake was more thorough than any GP appointment I\'ve had', full: 'The intake was more thorough than any GP appointment I\'ve had. They actually read what I submitted. The consultation was well-prepared and focused.' },
-    { name: 'Daniel R.', date: 'April 2025', highlight: 'Professional, efficient, and they actually explained my results', full: 'Professional, efficient, and they actually explained my results in a way that made sense. First time I understood what my blood work meant beyond "in range" or "out of range."' },
-  ],
 
   faqs: [
     { q: 'Why might I need two blood tests?', a: 'For some hormone markers, clinical guidelines call for two separate fasted morning blood draws (7am to 11am, on different days) before treatment can be considered. Where that applies, both referrals are issued as part of your pathway.' },
@@ -136,11 +131,6 @@ export const metabolicWeightLossConfig: ProgramPageConfig = {
     { title: 'Body composition', body: 'Weight on a scale is only one number. We track the markers that sit behind body composition, and your doctor reviews them with you.' },
   ],
 
-  testimonials: [
-    { name: 'Tom B.', date: 'February 2025', highlight: 'First time a doctor approached this from a metabolic angle', full: 'First time a doctor approached this from a metabolic angle rather than just telling me to eat less and move more. The consultation was thorough and actually explained what was happening with my insulin.' },
-    { name: 'Chris H.', date: 'March 2025', highlight: 'My doctor identified specific patterns in my bloodwork I\'d never had explained before', full: 'My doctor identified specific patterns in my bloodwork I\'d never had explained before. The intake process was detailed and the consultation felt prepared. They\'d actually reviewed what I submitted.' },
-    { name: 'Sam K.', date: 'April 2025', highlight: 'Completely online and straightforward', full: 'Completely online and straightforward. The doctor was professional and the process from intake to consultation was well-organised. Exactly what I needed.' },
-  ],
 
   faqs: [
     { q: 'Will you just prescribe something for weight loss?', a: 'No. Treatment is only prescribed where clinically appropriate based on your blood results, medical history, and clinical assessment. We don\'t name or discuss specific medications on this website in compliance with TGA guidelines.' },
@@ -191,11 +181,6 @@ export const performancePlusConfig: ProgramPageConfig = {
     { title: 'Nutritional biomarkers', body: 'Low B12, vitamin D, ferritin or zinc can sit behind fatigue in people who train. All are in your panel.' },
   ],
 
-  testimonials: [
-    { name: 'Luke M.', date: 'February 2025', highlight: 'First time my blood work was looked at through a performance lens', full: 'First time my blood work was looked at through a performance lens rather than just checking I wasn\'t sick. The doctor understood what I was trying to achieve and the protocol reflected that.' },
-    { name: 'Alex C.', date: 'March 2025', highlight: 'The consultation was thorough and actually relevant to training', full: 'The consultation was thorough and actually relevant to training. They reviewed my intake properly and the session was focused on what I needed, not generic advice.' },
-    { name: 'Jordan P.', date: 'April 2025', highlight: 'Professional from start to finish', full: 'Professional from start to finish. The process is well-designed: intake, bloods, consultation in a logical sequence. And the doctor actually knew their stuff about performance physiology.' },
-  ],
 
   faqs: [
     { q: 'Is this program for elite athletes only?', a: 'No. The program is designed for anyone who trains consistently and feels their performance or recovery isn\'t matching their effort. You don\'t need to be competitive to benefit from understanding your biology.' },
@@ -251,11 +236,6 @@ export const hairRestorationConfig: ProgramPageConfig = {
     { title: 'Hair cycle', body: 'Hair moves through growth, rest and shedding phases. Your doctor explains where your results fit and what your options are.' },
   ],
 
-  testimonials: [
-    { name: 'Ben A.', date: 'January 2025', highlight: 'Finally approached with a blood test rather than just product recommendations', full: 'Finally approached with a blood test rather than just product recommendations. The doctor actually looked at my DHT and hormonal profile before suggesting anything. That alone was different.' },
-    { name: 'Matt S.', date: 'March 2025', highlight: 'The process felt clinical and legitimate', full: 'The process felt clinical and legitimate. The consultation was thorough and the doctor explained the connection between my hormonal markers and what was happening with my hair.' },
-    { name: 'Ryan C.', date: 'February 2025', highlight: 'Professional and actually knowledgeable', full: 'Professional and actually knowledgeable. Unlike the various online platforms I\'d tried before, the consultation involved a real doctor who understood the clinical side of hair loss.' },
-  ],
 
   faqs: [
     { q: 'Does this work for all types of hair loss?', a: 'Our program addresses androgenetic alopecia (male pattern hair loss), which represents the vast majority of male hair loss. Other causes (alopecia areata, telogen effluvium) are assessed during consultation and may be referred to a dermatologist where appropriate.' },
@@ -306,11 +286,6 @@ export const injuryRepairConfig: ProgramPageConfig = {
     { title: 'Hormonal environment', body: 'Hormone markers are linked to how the body builds and repairs tissue. Your doctor reviews them with the rest of your results.' },
   ],
 
-  testimonials: [
-    { name: 'Dave N.', date: 'February 2025', highlight: 'First time someone looked at the biological side of why I wasn\'t healing properly', full: 'First time someone looked at the biological side of why I wasn\'t healing properly. The doctor was thorough, understood injury physiology, and the consultation was properly focused.' },
-    { name: 'Andrew K.', date: 'March 2025', highlight: 'The process was well-organised and actually clinical', full: 'The process was well-organised and actually clinical. The blood panel was comprehensive and the consultation was clearly informed by what the results showed.' },
-    { name: 'Pete M.', date: 'April 2025', highlight: 'Felt like a proper medical consultation, not a supplement recommendation', full: 'Felt like a proper medical consultation, not a supplement recommendation. The doctor actually looked at my inflammatory markers and explained what they meant for recovery.' },
-  ],
 
   faqs: [
     { q: 'Is this a replacement for physiotherapy?', a: 'No. Our program addresses the biological environment in which your injury is healing. It works alongside, not instead of, appropriate physiotherapy and rehabilitation.' },
@@ -361,11 +336,6 @@ export const longevityConfig: ProgramPageConfig = {
     { title: 'Nutrient status', body: 'Vitamin D, B12, iron and other nutrient markers are part of your baseline and are rechecked at each review.' },
   ],
 
-  testimonials: [
-    { name: 'Richard H.', date: 'January 2025', highlight: 'The most comprehensive clinical review I\'ve ever had', full: 'The most comprehensive clinical review I\'ve ever had. The doctor approached it as optimisation rather than disease detection, which is exactly what I was looking for.' },
-    { name: 'Paul M.', date: 'March 2025', highlight: 'Finally someone who looks at biomarkers from a performance standpoint', full: 'Finally someone who looks at biomarkers from a performance standpoint. The consultation was thorough, evidence-based, and the doctor actually understood the longevity literature.' },
-    { name: 'Steven L.', date: 'February 2025', highlight: 'Professional and genuinely different to any GP experience', full: 'Professional and genuinely different to any GP experience I\'ve had. The depth of the blood panel alone was worth it. I finally have a proper baseline picture.' },
-  ],
 
   faqs: [
     { q: 'Is longevity medicine evidence-based?', a: 'Yes. Our approach is grounded in peer-reviewed research and uses established clinical markers. We don\'t offer unproven interventions. Where the evidence is emerging, we say so.' },
@@ -421,11 +391,6 @@ export const pathologyConfig: ProgramPageConfig = {
     { title: 'Nutritional status', body: 'Vitamin D, B12, iron studies, zinc: deficiencies that are worth knowing about.' },
   ],
 
-  testimonials: [
-    { name: 'Michael T.', date: 'February 2025', highlight: 'First time my results were actually explained to me in full', full: 'First time my results were actually explained to me in full. Not just "looks fine", but a proper review of each marker in context. Worth it for that alone.' },
-    { name: 'Jason B.', date: 'March 2025', highlight: 'The scope of the panel surprised me', full: 'The scope of the panel surprised me. I\'ve never had that many markers tested at once. The doctor consultation to interpret them was well-prepared and informative.' },
-    { name: 'Craig N.', date: 'April 2025', highlight: 'Exactly what I\'d been looking for', full: 'Exactly what I\'d been looking for: a comprehensive blood test with an actual doctor explaining what it means. The process was smooth from start to finish.' },
-  ],
 
   faqs: [
     { q: 'Do I need to be fasting for the blood test?', a: 'Most markers in our comprehensive panel require a fasted sample, typically 10–12 hours without food or drinks other than water. Your collection centre will confirm this when you attend.' },
@@ -475,11 +440,6 @@ export const sexualHealthConfig: ProgramPageConfig = {
     { title: 'Psychological context', body: 'Performance anxiety and psychological factors can compound physical drivers. Your doctor assesses the full clinical picture before any treatment is recommended.' },
   ],
 
-  testimonials: [
-    { name: 'S.B.', date: 'March 2025', highlight: 'Completely confidential and the doctor didn\'t make it awkward', full: 'Completely confidential and the doctor didn\'t make it awkward. They approached it like any other medical issue, which was exactly what I needed. Very professional.' },
-    { name: 'T.N.', date: 'February 2025', highlight: 'First time the issue was actually investigated rather than just treated at face value', full: 'First time the issue was actually investigated rather than just treated at face value. The blood panel revealed something I wasn\'t expecting and the doctor explained it clearly.' },
-    { name: 'D.W.', date: 'April 2025', highlight: 'The online process removed the barrier I\'d been putting up for years', full: 'The online process removed the barrier I\'d been putting up for years. The consultation was professional, thorough, and the doctor clearly had clinical expertise in this area.' },
-  ],
 
   faqs: [
     { q: 'Is the consultation truly private?', a: 'Yes. Your consultation is conducted entirely via telehealth and all records are maintained with the same confidentiality obligations as any medical practice. No information is shared without your consent.' },
@@ -562,11 +522,6 @@ export const skinRegenerationConfig: ProgramPageConfig = {
     { title: 'Hydration and barrier function', body: 'Hormone markers are linked to skin hydration and oil production in both men and women. Your panel includes them.' },
   ],
 
-  testimonials: [
-    { name: 'Oliver K.', date: 'March 2025', highlight: 'First time skin health was approached as a medical question', full: 'First time skin health was approached as a medical question rather than a cosmetic one. The doctor identified nutritional deficiencies I wasn\'t aware of. Very different experience.' },
-    { name: 'Nathan B.', date: 'February 2025', highlight: 'The blood panel revealed things my dermatologist never tested', full: 'The blood panel revealed things my dermatologist never tested. The consultation was thorough and the doctor connected my results to what was happening with my skin clearly.' },
-    { name: 'Liam T.', date: 'April 2025', highlight: 'Professional and evidence-based', full: 'Professional and evidence-based. No promises about what would happen, just a thorough clinical assessment and a protocol that made sense based on what my blood work showed.' },
-  ],
 
   faqs: [
     { q: 'Is this program suitable for acne in adults?', a: 'Yes. Adult acne can have hormonal and inflammatory factors that a blood panel can show. Your doctor will assess suitability during consultation.' },
