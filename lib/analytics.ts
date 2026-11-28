@@ -3,7 +3,8 @@
 // Privacy boundary: events carry routing context only (which form, which
 // step). Never pass names, emails, phone numbers, DOB, Medicare numbers or
 // questionnaire answers. Visitors stay anonymous on the public site.
-import posthog from 'posthog-js'
+// posthog-js is imported only when an event is sent, so the library is not
+// evaluated on pages that have not accepted cookies.
 
 export const POSTHOG_KEY = 'phc_udcwRxWEZTSTD7Mo7KoZFAugMKzb4bdtgSrBhRAbYVGt'
 
@@ -26,9 +27,11 @@ export function sanitizeUrl(value: unknown): unknown {
 type Props = Record<string, string | number | boolean | undefined>
 
 export function track(event: string, props?: Props) {
-  try {
-    if (posthog.__loaded) posthog.capture(event, props)
-  } catch {
-    /* analytics must never break a form */
-  }
+  void import('posthog-js')
+    .then(({ default: posthog }) => {
+      if (posthog.__loaded) posthog.capture(event, props)
+    })
+    .catch(() => {
+      /* analytics must never break a form */
+    })
 }
