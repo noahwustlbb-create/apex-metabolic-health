@@ -98,7 +98,7 @@ const PRODUCTS: Record<ProductType, Omit<Product, 'type'>> = {
   },
   'consult-hormone-recovery': {
     name: 'Hormone & Recovery Consultation',
-    description: 'Comprehensive telehealth consultation covering hormone optimisation and recovery. Your doctor reviews your results and builds your protocol where clinically appropriate.',
+    description: 'Comprehensive telehealth consultation covering hormone health and recovery. Your doctor reviews your results and builds your protocol where clinically appropriate.',
     price: 300,
     priceEnvKey: 'STRIPE_PRICE_CONSULT_HORMONE_RECOVERY',
   },

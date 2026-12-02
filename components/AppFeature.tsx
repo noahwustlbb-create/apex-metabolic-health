@@ -12,8 +12,8 @@ const LEFT_CALLOUTS = [
     body: 'Every draw plots a point. Patterns emerge across months, not single moments.',
   },
   {
-    title: 'Biological Age',
-    body: 'See how your biology ages relative to your chronological years.',
+    title: 'Doctor Notes',
+    body: 'Your doctor’s notes on every result, in plain English.',
   },
   {
     title: 'Review Timeline',
@@ -23,12 +23,12 @@ const LEFT_CALLOUTS = [
 
 const RIGHT_CALLOUTS = [
   {
-    title: 'Protocol Visibility',
-    body: 'Your current protocol, dosing schedule, and doctor notes. Always visible.',
+    title: 'Your Plan',
+    body: 'Your current plan, next steps and doctor notes. Always visible.',
   },
   {
-    title: 'Clinical Progress',
-    body: 'Track your treatment response between consultations, not just at them.',
+    title: 'Check-ins',
+    body: 'Check in with your care team between consultations, not just at them.',
   },
   {
     title: 'Clinical Team',
@@ -167,7 +167,7 @@ export function AppPhoneMockup({ inView, delay = 0.2 }: { inView: boolean; delay
               marginBottom: 8,
             }}
           >
-            Biological Age
+            Your panel
           </p>
           <div
             style={{
@@ -188,10 +188,10 @@ export function AppPhoneMockup({ inView, delay = 0.2 }: { inView: boolean; delay
                   letterSpacing: '-0.04em',
                 }}
               >
-                31
+                23+
               </span>
               <span style={{ fontSize: 7.5, color: 'var(--text-primary)', display: 'block', marginTop: 1 }}>
-                biological
+                markers
               </span>
             </div>
             <div style={{ textAlign: 'right', paddingBottom: 10 }}>
@@ -204,10 +204,10 @@ export function AppPhoneMockup({ inView, delay = 0.2 }: { inView: boolean; delay
                   lineHeight: 1,
                 }}
               >
-                38
+                3
               </span>
               <span style={{ fontSize: 7.5, color: 'var(--blue-dark)', display: 'block', marginTop: 1 }}>
-                chronological
+                months to review
               </span>
             </div>
           </div>
@@ -222,7 +222,7 @@ export function AppPhoneMockup({ inView, delay = 0.2 }: { inView: boolean; delay
               />
             </svg>
             <span style={{ fontSize: 7.5, color: 'var(--blue-dark)', fontWeight: 700 }}>
-              Biological age tracked over time
+              Every result read by a doctor
             </span>
           </div>
         </div>

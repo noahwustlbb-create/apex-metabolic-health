@@ -45,7 +45,7 @@ export default function Home() {
       <StageToneProvider>
       {/* Noah's structure (12 Nov 2026): 01 hero (neutral until the pick),
           02 about you, 03 protocols, 04 approach (with the box band after
-          Optimise and Review), 05 why Apex, FAQ, 06 ready to start, black
+          Plan and Review), 05 why Apex, FAQ, 06 ready to start, black
           footer. */}
       <main id="main-content" className="home-main">
         <StageHero />

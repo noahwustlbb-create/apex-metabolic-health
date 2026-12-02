@@ -55,10 +55,10 @@ export const metadata: Metadata = {
   keywords: [
     'hormone clinic Australia',
     'metabolic health clinic',
-    'hormone optimisation telehealth',
+    'hormone health telehealth',
     'doctor-led telehealth Australia',
     'comprehensive blood test Australia',
-    'medical weight loss doctor',
+    'weight management doctor',
     'AHPRA registered telehealth',
     'men\'s health clinic online',
   ],

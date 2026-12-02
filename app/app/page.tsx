@@ -15,20 +15,20 @@ const FEATURES = [
     body: 'Every draw plots a point. Watch patterns emerge across months, not single snapshots.',
   },
   {
-    title: 'Biological Age',
-    body: 'See how your biology ages relative to your chronological years in real time.',
+    title: 'Doctor Notes',
+    body: 'Your doctor’s notes on every result, in plain English.',
   },
   {
-    title: 'Protocol Visibility',
-    body: 'Your current protocol, dosing schedule, and doctor notes. Always accessible.',
+    title: 'Your Plan',
+    body: 'Your current plan, next steps and doctor notes. Always accessible.',
   },
   {
     title: 'Review Timeline',
     body: 'Know exactly when your next review is, and what will be assessed.',
   },
   {
-    title: 'Clinical Progress',
-    body: 'Track your treatment response between consultations, not just at them.',
+    title: 'Check-ins',
+    body: 'Check in with your care team between consultations, not just at them.',
   },
   {
     title: 'Direct Team Access',
