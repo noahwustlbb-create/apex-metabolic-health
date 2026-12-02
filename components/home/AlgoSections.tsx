@@ -65,7 +65,7 @@ const W = {
 
 /** 03 About you: who it is for, how they feel, what they want to know. */
 const QUESTIONS = [
-  { t: 'Why do I feel flat?', b: 'Tired by mid-afternoon, slower to recover, not as sharp as you were. You want a reason, not a shrug.' },
+  { t: 'Where do I start?', b: 'You have questions about your health and want a straight answer from a doctor, not a guess.' },
   { t: 'What do my numbers say?', b: 'Your hormone markers, thyroid, iron, heart and metabolic health, measured in one blood panel.' },
   { t: 'What do I do about it?', b: 'A doctor who reads every result with you, and a plan you understand.' },
 ]
@@ -73,7 +73,7 @@ export function AboutYou() {
   return (
     <section className="al-sec al-about" aria-labelledby="about-title">
       <div className="container-x">
-        <Head id="about-title" n="03" k="About you" title="Told you're fine. Still don't feel it." cap={['Men and women', 'Australians 18 to 80', 'No GP referral']} />
+        <Head id="about-title" n="03" k="About you" title="Questions about your health? Start with your numbers." cap={['Men and women', 'Australians 18 to 80', 'No GP referral']} />
         <div className="al-about-grid">
           {/* Not a young couple (Noah, 13 Nov 2026): a man flat at dawn in a real kitchen, "told you're fine". */}
           <Photo className="al-about-main" src="/photos/man-kitchen-dawn.webp" alt="A man in his forties leaning on his kitchen bench at dawn, looking tired" women={W.portrait} />
