@@ -211,14 +211,14 @@ export interface ProgramMeta {
 }
 
 export const PROGRAMS: Record<ProgramId, ProgramMeta> = {
-  hormone: { id: 'hormone', name: 'Hormone Optimisation', portal: 'Hormone Optimisation', href: '/programs/hormone-optimisation' },
-  weight: { id: 'weight', name: 'Medical Weight Loss', portal: 'Weight Loss & Metabolic', href: '/programs/metabolic-weight-loss' },
+  hormone: { id: 'hormone', name: 'Hormone Health', portal: 'Hormone Optimisation', href: '/programs/hormone-optimisation' },
+  weight: { id: 'weight', name: 'Weight Management', portal: 'Weight Loss & Metabolic', href: '/programs/metabolic-weight-loss' },
   sexual: { id: 'sexual', name: 'Sexual Health', portal: 'Sexual Health', href: '/programs/sexual-health' },
-  injury: { id: 'injury', name: 'Recovery and Injury Repair', portal: 'Recovery & Injury Repair', href: '/programs/injury-repair' },
-  performance: { id: 'performance', name: 'Performance Optimisation', portal: 'Performance Optimisation', href: '/programs/performance-plus' },
-  longevity: { id: 'longevity', name: 'Anti-Ageing and Longevity', portal: 'Anti-Ageing & Longevity', href: '/programs/longevity' },
-  skin: { id: 'skin', name: 'Skin Regeneration', portal: 'Skin & Hair', href: '/programs/skin-regeneration' },
-  hair: { id: 'hair', name: 'Hair Restoration', portal: 'Hair Restoration', href: '/programs/hair-restoration' },
+  injury: { id: 'injury', name: 'Injury Care', portal: 'Recovery & Injury Repair', href: '/programs/injury-repair' },
+  performance: { id: 'performance', name: 'Training and Recovery', portal: 'Performance Optimisation', href: '/programs/performance-plus' },
+  longevity: { id: 'longevity', name: 'Healthy Ageing and Longevity', portal: 'Anti-Ageing & Longevity', href: '/programs/longevity' },
+  skin: { id: 'skin', name: 'Skin Health', portal: 'Skin & Hair', href: '/programs/skin-regeneration' },
+  hair: { id: 'hair', name: 'Hair Health', portal: 'Hair Restoration', href: '/programs/hair-restoration' },
   bloods: { id: 'bloods', name: 'Comprehensive Blood Tests', portal: 'Comprehensive Blood Tests', href: '/programs/pathology' },
 }
 

@@ -4,7 +4,7 @@ import { skinRegenerationConfig } from '@/lib/program-configs'
 
 export const metadata = pageMetadata({
   path: '/programs/skin-regeneration',
-  title: 'Skin Regeneration',
+  title: 'Skin Health',
   description: 'Doctor-led skin regeneration program. Hormonal and nutritional assessment, AHPRA-registered doctors, clinically assessed protocols.',
 })
 

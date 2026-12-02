@@ -11,12 +11,12 @@ import MarketingConsent from '@/components/MarketingConsent'
 
 
 const PROGRAMS = [
-  'Hormone Optimisation',
-  'Performance & Recovery',
-  'Metabolic Weight Loss',
-  'Hair Restoration',
-  'Skin Regeneration',
-  'Injury Repair & Recovery',
+  'Hormone Health',
+  'Training and Recovery',
+  'Weight Management',
+  'Hair Health',
+  'Skin Health',
+  'Injury Care',
   'Longevity Protocol',
   'Not sure yet',
 ]

@@ -167,7 +167,7 @@ const PHOTOS: Record<string, ProgramPhotos> = {
 // same shape as the hero it replaces (portrait for portrait, wide for wide) so the layout does not move.
 const PHOTOS_WOMEN: Record<string, Partial<ProgramPhotos>> = {
   // Hero is the sprinter (Noah, 15 Nov 2026: "for women's hormone make it this photo"), the same photo as the
-  // women's Hormone card on the home page. Performance Optimisation has its own kettlebell photo (16 Nov 2026).
+  // women's Hormone card on the home page. Training and Recovery has its own kettlebell photo (16 Nov 2026).
   'hormone-optimisation': { hero: IMG.sprintWoman, card: IMG.womanLaptop, bandA: IMG.trailRun },
   'metabolic-weight-loss': { hero: IMG.wWalk, card: IMG.womanLaptop, brk: IMG.trailRun, bandB: BAND.duskWoman, how: IMG.darkWoman, cta: IMG.womanCall },
   // Longevity also shows the Field Notes rail (trail run, sprinter, laptop), so those three stay off the page.

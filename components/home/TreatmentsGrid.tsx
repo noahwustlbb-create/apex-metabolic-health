@@ -7,7 +7,7 @@ import { TREATMENT_CARDS, type GridCard } from '@/lib/treatments-grid'
  * references. On mobile, tap to navigate; on desktop, hover to expand").
  * Server rendered, CSS only.
  *
- * - One full-bleed feature card (Hormone Optimisation): image, dark gradient,
+ * - One full-bleed feature card (Hormone Health): image, dark gradient,
  *   white label bottom left.
  * - Then rows of three that alternate: image card + two bordered white cards,
  *   two white cards + image card, and so on.

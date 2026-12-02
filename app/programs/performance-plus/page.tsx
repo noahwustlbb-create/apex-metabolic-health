@@ -4,7 +4,7 @@ import { performancePlusConfig } from '@/lib/program-configs'
 
 export const metadata = pageMetadata({
   path: '/programs/performance-plus',
-  title: 'Performance Optimisation',
+  title: 'Training and Recovery',
   description: 'Doctor-led performance and recovery optimisation. Comprehensive blood panel, AHPRA-registered doctors, evidence-based protocols.',
 })
 

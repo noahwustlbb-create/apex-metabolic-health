@@ -4,7 +4,7 @@ import { hormoneOptimisationConfig } from '@/lib/program-configs'
 
 export const metadata = pageMetadata({
   path: '/programs/hormone-optimisation',
-  title: 'Hormone Optimisation',
+  title: 'Hormone Health',
   description: 'Doctor-led hormonal and metabolic health assessment. Comprehensive blood panel, AHPRA-registered doctors, personalised protocol.',
 })
 

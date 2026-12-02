@@ -1,14 +1,14 @@
 /** Single source of truth for program names, slugs, and destinations. */
 export const CANONICAL_PROGRAMS = [
   {
-    name: 'Hormone Optimisation',
+    name: 'Hormone Health',
     slug: 'hormone-optimisation',
     portalHref: 'https://app.apexmetabolichealth.com.au/intake/hormone',
     websiteHref: '/programs/hormone-optimisation',
     navType: 'hormone',
   },
   {
-    name: 'Medical Weight Loss',
+    name: 'Weight Management',
     slug: 'metabolic-weight-loss',
     portalHref: 'https://app.apexmetabolichealth.com.au/signup',
     websiteHref: '/programs/metabolic-weight-loss',
@@ -22,14 +22,14 @@ export const CANONICAL_PROGRAMS = [
     navType: 'sexual',
   },
   {
-    name: 'Recovery and Injury Repair',
+    name: 'Injury Care',
     slug: 'injury-repair',
     portalHref: 'https://app.apexmetabolichealth.com.au/signup',
     websiteHref: '/programs/injury-repair',
     navType: 'recovery',
   },
   {
-    name: 'Anti-Ageing and Longevity',
+    name: 'Healthy Ageing and Longevity',
     slug: 'longevity',
     portalHref: 'https://app.apexmetabolichealth.com.au/signup',
     websiteHref: '/programs/longevity',

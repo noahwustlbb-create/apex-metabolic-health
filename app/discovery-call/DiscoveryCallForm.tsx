@@ -15,8 +15,8 @@ import { InnerHero, InnerFoot, SHOTS, Photo } from '@/components/inner/InnerSect
  */
 
 const TREATMENTS = [
-  'Hormone Optimisation', 'Medical Weight Loss', 'Performance and Recovery', 'Hair Restoration', 'Sexual Health',
-  'Skin Regeneration', 'Injury Repair', 'Anti-Ageing and Longevity', 'Blood panel', 'Not sure yet',
+  'Hormone Health', 'Weight Management', 'Training and Recovery', 'Hair Health', 'Sexual Health',
+  'Skin Health', 'Injury Care', 'Healthy Ageing and Longevity', 'Blood panel', 'Not sure yet',
 ]
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Any day']
 const TIMES = ['Morning (8am to 12pm)', 'Afternoon (12pm to 5pm)', 'Evening (5pm to 7pm)']

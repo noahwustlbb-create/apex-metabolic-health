@@ -1,7 +1,7 @@
 'use client'
 
 const HEALTH_CONDITIONS = [
-  'Weight Management: Weight Loss Solutions',
+  'Weight Management',
   'Sports Injury & Joint Health: Chronic Care',
   'Longevity: Recovery and Performance',
   'Hair Loss', 'Erectile Dysfunction', 'Sleep Study: Sleep Apnoea',

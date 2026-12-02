@@ -32,12 +32,12 @@ const ROWS: Row[] = [
   { slug: 'hormone-optimisation', sub: 'Energy · drive · hormones' },
   { slug: 'metabolic-weight-loss', sub: 'Metabolic health · weight' },
   { slug: 'pathology', sub: 'One panel · doctor read' },
-  { slug: 'performance-plus', name: 'Performance Optimisation', sub: 'Training · output · recovery' },
+  { slug: 'performance-plus', name: 'Training and Recovery', sub: 'Training · output · recovery' },
   { slug: 'injury-repair', sub: 'Joints · tissue · recovery' },
   { slug: 'longevity', sub: 'Healthspan · prevention' },
   { slug: 'sexual-health', sub: 'Confidence · function' },
   { slug: 'skin-regeneration', sub: 'Skin quality · texture' },
-  { slug: 'hair-restoration', name: 'Hair Restoration', sub: 'Scalp · density' },
+  { slug: 'hair-restoration', name: 'Hair Health', sub: 'Scalp · density' },
 ]
 
 // The one card image that shows a person (a man sprinting) has a women's twin for the women's site

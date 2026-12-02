@@ -4,7 +4,7 @@ import { injuryRepairConfig } from '@/lib/program-configs'
 
 export const metadata = pageMetadata({
   path: '/programs/injury-repair',
-  title: 'Injury Repair & Recovery',
+  title: 'Injury Care',
   description: 'Doctor-led injury repair and recovery program. Clinical assessment of recovery markers, AHPRA-registered doctors, evidence-based protocols.',
 })
 

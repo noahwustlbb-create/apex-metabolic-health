@@ -4,7 +4,7 @@ import { hairRestorationConfig } from '@/lib/program-configs'
 
 export const metadata = pageMetadata({
   path: '/programs/hair-restoration',
-  title: 'Hair Restoration',
+  title: 'Hair Health',
   description: 'Doctor-led hair restoration program. Hormonal blood panel, AHPRA-registered doctors, clinically assessed protocols.',
 })
 

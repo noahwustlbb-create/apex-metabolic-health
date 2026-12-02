@@ -30,11 +30,11 @@ const SHARED_FAQS: ProgramPageConfig['faqs'] = [
   },
 ]
 
-// ─── Hormone Optimisation ──────────────────────────────────────────────────────
+// ─── Hormone Health ──────────────────────────────────────────────────────
 
 export const hormoneOptimisationConfig: ProgramPageConfig = {
   slug: 'hormone-optimisation',
-  name: 'Hormone Optimisation',
+  name: 'Hormone Health',
   category: 'Hormonal Health',
 
   headline: 'Hormonal health.',
@@ -93,11 +93,11 @@ export const hormoneOptimisationConfig: ProgramPageConfig = {
   },
 }
 
-// ─── Metabolic Weight Loss ─────────────────────────────────────────────────────
+// ─── Weight Management ─────────────────────────────────────────────────────
 
 export const metabolicWeightLossConfig: ProgramPageConfig = {
   slug: 'metabolic-weight-loss',
-  name: 'Medical Weight Loss',
+  name: 'Weight Management',
   category: 'Metabolic Health',
 
   headline: 'Medical weight loss.',
@@ -143,12 +143,12 @@ export const metabolicWeightLossConfig: ProgramPageConfig = {
   intakeUrl: '/signup',
 }
 
-// ─── Performance Plus ──────────────────────────────────────────────────────────
+// ─── Training and Recovery ──────────────────────────────────────────────────────────
 
 export const performancePlusConfig: ProgramPageConfig = {
   slug: 'performance-plus',
-  name: 'Performance Optimisation',
-  category: 'Performance & Recovery',
+  name: 'Training and Recovery',
+  category: 'Training and Recovery',
 
   headline: 'Performance, measured.',
   headlineAccent: 'Built on your biology.',
@@ -193,11 +193,11 @@ export const performancePlusConfig: ProgramPageConfig = {
   intakeUrl: '/signup',
 }
 
-// ─── Hair Restoration ──────────────────────────────────────────────────────────
+// ─── Hair Health ──────────────────────────────────────────────────────────
 
 export const hairRestorationConfig: ProgramPageConfig = {
   slug: 'hair-restoration',
-  name: 'Hair Restoration',
+  name: 'Hair Health',
   category: 'Hair & Scalp Health',
 
   headline: 'Hair restoration.',
@@ -244,7 +244,7 @@ export const hairRestorationConfig: ProgramPageConfig = {
   ],
 
   ctaHeadline: 'Start with a proper clinical assessment.',
-  ctaBody: 'Complete the pre-screen. Your doctor reviews your hormonal profile and contacts you to confirm suitability for the Hair Restoration program.',
+  ctaBody: 'Complete the pre-screen. Your doctor reviews your hormonal profile and contacts you to confirm suitability for the Hair Health program.',
   intakeUrl: '/signup',
 }
 
@@ -252,7 +252,7 @@ export const hairRestorationConfig: ProgramPageConfig = {
 
 export const injuryRepairConfig: ProgramPageConfig = {
   slug: 'injury-repair',
-  name: 'Injury Repair & Recovery',
+  name: 'Injury Care',
   category: 'Recovery & Rehabilitation',
 
   headline: 'Recovery, measured.',
@@ -302,7 +302,7 @@ export const injuryRepairConfig: ProgramPageConfig = {
 
 export const longevityConfig: ProgramPageConfig = {
   slug: 'longevity',
-  name: 'Anti-Ageing & Longevity',
+  name: 'Healthy Ageing and Longevity',
   category: 'Longevity & Healthspan',
 
   headline: 'Longevity, measured.',
@@ -454,7 +454,7 @@ export const sexualHealthConfig: ProgramPageConfig = {
   // Women's site (Noah, 15 Nov 2026: "women's version aswell"). The men's page above names men's conditions; this
   // is menopause-led on purpose: the clinic's draft protocols cover women's care only around perimenopause and
   // menopause (APX-PRO-07; the sexual health protocol APX-PRO-03 is men only), so the page says who it is for.
-  // Menopause itself sits under Hormone Optimisation. No medicine names and no outcome claims.
+  // Menopause itself sits under Hormone Health. No medicine names and no outcome claims.
   // `undefined` keeps the line above.
   women: {
     category: 'Women\'s Sexual Health',
@@ -474,16 +474,16 @@ export const sexualHealthConfig: ProgramPageConfig = {
     ],
     faqs: [
       undefined,
-      { q: 'Who is the women\'s program for?', a: 'Women going through perimenopause or menopause. Low desire and discomfort are often part of that stage, which sits under our Hormone Optimisation program, and your doctor can look at both together. If that is not you, your doctor will tell you and point you to the right place, usually your GP.' },
+      { q: 'Who is the women\'s program for?', a: 'Women going through perimenopause or menopause. Low desire and discomfort are often part of that stage, which sits under our Hormone Health program, and your doctor can look at both together. If that is not you, your doctor will tell you and point you to the right place, usually your GP.' },
     ],
   },
 }
 
-// ─── Skin Regeneration ─────────────────────────────────────────────────────────
+// ─── Skin Health ─────────────────────────────────────────────────────────
 
 export const skinRegenerationConfig: ProgramPageConfig = {
   slug: 'skin-regeneration',
-  name: 'Skin Regeneration',
+  name: 'Skin Health',
   category: 'Skin Health',
 
   headline: 'Skin, from the inside.',

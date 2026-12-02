@@ -10,15 +10,15 @@ export type EnquiryType =
   | 'sleep'
 
 export const ENQUIRY_LABELS: Record<EnquiryType, string> = {
-  'trt': 'Hormone Optimisation',
-  'performance': 'Performance & Recovery',
-  'weight-loss': 'Weight Loss',
-  'injury-repair': 'Injury Repair & Recovery',
-  'hair': 'Hair Restoration',
-  'skin': 'Skin Regeneration',
+  'trt': 'Hormone Health',
+  'performance': 'Training and Recovery',
+  'weight-loss': 'Weight Management',
+  'injury-repair': 'Injury Care',
+  'hair': 'Hair Health',
+  'skin': 'Skin Health',
   'sexual-health': 'Sexual Health',
-  'anti-aging': 'Anti-Aging & Longevity',
-  'sleep': 'Sleep Optimisation',
+  'anti-aging': 'Healthy Ageing and Longevity',
+  'sleep': 'Sleep Health',
 }
 
 // bloodygoodtests.com.au panel URLs - shown when patient has no existing bloods
@@ -61,32 +61,32 @@ const PRODUCTS: Record<ProductType, Omit<Product, 'type'>> = {
     priceEnvKey: 'STRIPE_PRICE_PANEL_HORMONE',
   },
   'panel-performance': {
-    name: 'Performance & Recovery Panel',
+    name: 'Training and Recovery Panel',
     description: 'Markers covering hormonal output, recovery capacity, inflammation, and tissue repair. Collect at any accredited pathology centre.',
     price: 150,
     priceEnvKey: 'STRIPE_PRICE_PANEL_INJURY',
   },
   'panel-weight-loss': {
-    name: 'Metabolic Weight Loss Panel',
-    description: 'Targeted metabolic and hormonal markers to guide your weight loss protocol. Collect at any accredited pathology centre.',
+    name: 'Weight Management Panel',
+    description: 'Targeted metabolic and hormonal markers to inform your doctor’s assessment. Collect at any accredited pathology centre.',
     price: 150,
     priceEnvKey: 'STRIPE_PRICE_PANEL_WEIGHT_LOSS',
   },
   'panel-injury': {
-    name: 'Injury Recovery Panel',
+    name: 'Injury Care Panel',
     description: 'Markers to assess recovery capacity, inflammation, and tissue repair. Collect at any accredited pathology centre.',
     price: 150,
     priceEnvKey: 'STRIPE_PRICE_PANEL_INJURY',
   },
   'panel-hair': {
-    name: 'Hair Restoration Panel',
+    name: 'Hair Health Panel',
     description: 'Hormonal and nutritional markers linked to hair loss and scalp health. Collect at any accredited pathology centre.',
     price: 150,
     priceEnvKey: 'STRIPE_PRICE_PANEL_HAIR',
   },
   'panel-skin': {
-    name: 'Skin Regeneration Panel',
-    description: 'Hormonal and inflammatory markers that influence skin health and regeneration. Collect at any accredited pathology centre.',
+    name: 'Skin Health Panel',
+    description: 'Hormonal and inflammatory markers that influence skin health. Collect at any accredited pathology centre.',
     price: 150,
     priceEnvKey: 'STRIPE_PRICE_PANEL_SKIN',
   },

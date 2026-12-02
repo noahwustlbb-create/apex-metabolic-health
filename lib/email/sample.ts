@@ -3,7 +3,7 @@ import type { EmailData } from './templates'
 /** Realistic placeholder data so previews show how a real send actually looks. */
 export const SAMPLE: EmailData = {
   firstName: 'James',
-  program: 'Hormone Optimisation',
+  program: 'Hormone Health',
   doctorName: 'Dr Sarah Chen',
   appointmentDate: 'Thursday, 14 August 2026',
   appointmentTime: '10:30am AEST',
