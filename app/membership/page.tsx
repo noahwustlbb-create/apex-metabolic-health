@@ -8,7 +8,7 @@ import ImageryNote from '@/components/ImageryNote'
 /**
  * /membership in the AlgoRx "Performance Club" treatment (12 Nov 2026), Apex's
  * own model: no points, no tiers. Dark photo hero (no price on the first
- * screen) -> three bordered dark cards (member pricing, free escripts, reviews
+ * screen) -> three bordered dark cards (member pricing, escript fee included, reviews
  * about every 3 months) -> the one tier card, Apex Member $99 a month, on a
  * texture, with what's included as ticks -> FAQ accordion -> CTA to the portal
  * membership page (lib/portal.ts). Facts from the live pricing data; no
@@ -23,7 +23,7 @@ const Ic = {
 
 const CARDS = [
   { k: 'Member pricing', t: 'Member rates on everything.', b: 'Your first panel at $199 instead of $280, follow-ups at $139, consults at the member rate, and medication at the pharmacy cost price. The AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee are included.', ic: Ic.tag },
-  { k: 'Free escripts', t: 'No escript fee.', b: 'The $155 escript release fee is included. Scripts go to our approved cGMP partner pharmacies or to your own pharmacy (not NSW).', ic: Ic.script },
+  { k: 'Escript fee included', t: 'Escript fee included for members.', b: 'For members, the $155 escript release fee is included in the $99 monthly membership. Scripts go to our approved cGMP partner pharmacies or to your own pharmacy (not NSW).', ic: Ic.script },
   { k: 'Reviews', t: 'A review about every 3 months.', b: 'Follow-up bloods and a doctor review built into your plan, with nursing check-ins every 6 to 8 weeks in between.', ic: Ic.review },
 ]
 
@@ -72,7 +72,7 @@ export default function MembershipPage() {
 
         <section className="al-sec" aria-labelledby="mb-cards">
           <div className="container-x">
-            <Head id="mb-cards" kicker="What members get" title="Three things change." cap={['Member pricing', 'Free escripts', 'Reviews every 3 months']} />
+            <Head id="mb-cards" kicker="What members get" title="Three things change." cap={['Member pricing', 'Escript fee included', 'Reviews every 3 months']} />
             <ul className="ip-cards" role="list">
               {CARDS.map((c, i) => (
                 <li key={c.k} className="al-card ip-card" data-dark>

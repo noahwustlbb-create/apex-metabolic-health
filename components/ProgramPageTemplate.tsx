@@ -409,6 +409,8 @@ function FAQ({ config }: { config: ProgramPageConfig }) {
           <p className="al-k">{'// Straight answers'}</p>
           <h2 id="pa-faq" className="al-h2"><Accent><>You ask,<br />we answer.</></Accent></h2>
           <p className="al-lead pa-faq-lead">The straight answers on {config.name.toLowerCase()}, bloods and your doctor.</p>
+          {/* Balanced risk line on every program page (AHPRA s 133 / TGA: do not minimise risk). */}
+          <p className="al-lead pa-faq-lead pa-risk">Every treatment has risks and possible side effects. Your doctor talks them through before anything is prescribed, and a consult does not guarantee a prescription. If a treatment is an unapproved product accessed through the TGA Special Access Scheme, your doctor will tell you before you agree to it. Urgent symptoms, call 000.</p>
           <Link href="/faqs" className="al-pill">All questions <Arrow /></Link>
         </div>
         <div className="al-faq-list">

@@ -109,7 +109,7 @@ export function AboutYou() {
 const STEPS = [
   { k: 'Test', t: 'Bloods near you.', b: '23+ markers from one draw at a collection centre near you. Most results are back in about 48 hours.' },
   { k: 'Assess', t: 'A doctor reads every result.', b: 'Results come into your portal automatically and a doctor reviews them before you see them. Then you talk it through, results open.' },
-  { k: 'Optimise', t: 'Normal isn’t optimal.', b: 'Your doctor sets a plan aimed at where you work best, not just inside the reference range. If treatment is suitable, it is dispensed discreetly.' },
+  { k: 'Plan', t: 'A plan that fits you.', b: 'Your doctor talks through your results, the options and their risks. Treatment is only prescribed if it is clinically suitable, and is dispensed discreetly.' },
   { k: 'Review', t: 'Measure again.', b: 'Follow-up bloods and a review about every 3 months, so the plan follows your numbers. Your trend lives in your portal.' },
 ]
 export function Approach() {
@@ -278,7 +278,7 @@ const ClubIc = {
 }
 const CLUB = [
   { k: 'Member pricing', t: 'Member rates on everything.', b: 'Panels, consults and follow-ups at the member rate. For members, medication is at the pharmacy cost price, and the AHI fee (on average $350 to $650 per order, from $50) and the $155 escript fee are included.', ic: ClubIc.tag },
-  { k: 'Free escripts', t: 'No escript fee.', b: 'The $155 escript release fee is included. Scripts go to our approved cGMP partner pharmacies or to your own pharmacy.', ic: ClubIc.script },
+  { k: 'Escript fee included', t: 'Escript fee included for members.', b: 'For members, the $155 escript release fee is included in the $99 monthly membership. Scripts go to our approved cGMP partner pharmacies or to your own pharmacy.', ic: ClubIc.script },
   { k: 'Reviews', t: 'A review about every 3 months.', b: 'Follow-up bloods and a doctor review built into your plan, with nursing check-ins in between.', ic: ClubIc.review },
 ]
 export function HomeClub() {

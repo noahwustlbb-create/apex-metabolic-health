@@ -13,7 +13,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: 'Are your doctors actually AHPRA-registered?',
-    a: 'Yes, unconditionally. Every consultation is conducted by an AHPRA-registered medical practitioner. We publish our registration details and you can verify any of our doctors directly on the AHPRA national register.',
+    a: 'Yes, unconditionally. Every consultation is conducted by an AHPRA-registered medical practitioner. You can check any Australian doctor’s registration on the public AHPRA register at ahpra.gov.au, and we will give you your doctor’s name and registration number on request.',
   },
   {
     q: 'Where do I get my blood test done?',

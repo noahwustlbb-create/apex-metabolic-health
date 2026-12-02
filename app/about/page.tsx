@@ -26,9 +26,9 @@ const STORY: { k: string; t: string; ps: string[]; chips?: string[]; shot: Shot 
   },
   {
     k: 'How we think',
-    t: 'Normal isn’t optimal.',
+    t: 'Your numbers, read properly.',
     ps: [
-      'A result inside the reference range is not always where you feel your best. Our doctors read your markers for how you actually function, and set a plan aimed at where you work best, not just inside the range.',
+      'A doctor reads every marker alongside your symptoms and history, explains what it means for you, and only recommends treatment if it is clinically suitable.',
       'Then we measure again. Follow-up bloods and a review about every 3 months, so the plan follows your numbers, and your trend lives in your portal.',
     ],
     chips: ['Measure first. Then treat.', 'Review every 3 months'],
@@ -39,9 +39,9 @@ const STORY: { k: string; t: string; ps: string[]; chips?: string[]; shot: Shot 
     t: 'Doctors, labs and pharmacies you can check.',
     ps: [
       'Every consultation is with an AHPRA-registered doctor who works in hormone and metabolic health. Bloods run through NATA-accredited pathology. If treatment is suitable, it is dispensed by Australian cGMP partner pharmacies and delivered discreetly.',
-      'Apex Metabolic Health is operated by Imperial Equity Investments Pty Ltd, a registered Australian company based on the Gold Coast, Queensland. Every claim on this page links to the body that regulates it.',
+      'Apex Metabolic Health is operated by Imperial Equity Investments Pty Ltd, a registered Australian company based on the Gold Coast, Queensland. Doctors are registered with AHPRA, and you can check any registration on the public AHPRA register.',
     ],
-    chips: ['AHPRA', 'NATA', 'cGMP partner pharmacies', 'LegitScript'],
+    chips: ['AHPRA', 'NATA', 'cGMP partner pharmacies'],
     shot: SHOTS.phoneHand,
   },
 ]

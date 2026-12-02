@@ -89,7 +89,7 @@ export default function DiscoveryCallForm() {
         <InnerHero
           kicker="Free call"
           title="Talk to the team first."
-          lead="Fifteen minutes with our clinical team on whether Apex is the right fit for you. Free, no obligation, no hard sell."
+          lead="Fifteen minutes with our clinical team on whether Apex is the right fit for you. Free, no obligation, no hard sell. It is not a medical consult, so no advice or prescribing happens on the call."
           cap={['Free', 'Monday to Saturday', 'Reply within 1 business day']}
           cta={false}
         />
