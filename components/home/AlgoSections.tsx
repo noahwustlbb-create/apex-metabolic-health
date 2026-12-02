@@ -80,7 +80,7 @@ export function AboutYou() {
           <div className="al-about-side">
             <div className="al-card al-about-card">
               <p className="al-lead al-about-lead">
-                Apex is for adults who want to understand their health properly. Your bloods came back &ldquo;normal&rdquo; but something is off, or you simply want to know where you stand before it becomes a problem.
+                Apex is for adults who want to understand their health properly. Whether you have questions about your results or simply want to know where you stand, a doctor reads your bloods with you.
               </p>
               <ol className="al-qs" role="list">
                 {QUESTIONS.map((q, i) => (
@@ -105,7 +105,7 @@ export function AboutYou() {
   )
 }
 
-/** 04 Approach: Test, Assess, Optimise, Review, on black. */
+/** 04 Approach: Test, Assess, Plan, Review, on black. */
 const STEPS = [
   { k: 'Test', t: 'Bloods near you.', b: '23+ markers from one draw at a collection centre near you. Most results are back in about 48 hours.' },
   { k: 'Assess', t: 'A doctor reads every result.', b: 'Results come into your portal automatically and a doctor reviews them before you see them. Then you talk it through, results open.' },
@@ -117,7 +117,7 @@ export function Approach() {
     <section className="al-sec al-how" id="approach" aria-labelledby="how-title">
       <div className="container-x">
         <div className="al-how-top">
-          <Head id="how-title" n="04" k="Approach" title="Test. Assess. Optimise. Review." dark />
+          <Head id="how-title" n="04" k="Approach" title="Test. Assess. Plan. Review." dark />
           <Photo className="al-how-photo" src="/photos/man-kitchen-dawn.webp" alt="A man leaning on his kitchen bench at dawn, a glass of water beside him" sizes="(min-width: 900px) 34vw, 100vw" />
         </div>
         <ol className="al-how-grid" role="list">
@@ -146,7 +146,7 @@ export function HomeHow() {
       <HowBand
         id="how-title"
         kicker="04 Approach"
-        title="Test. Assess. Optimise. Review."
+        title="Test. Assess. Plan. Review."
         cap={['Bloods: four steps', 'Programs: four steps', 'Doctor-led, start to finish']}
         rows={[{ label: 'Bloods', steps: BLOOD_STEPS }, { label: 'Programs', steps: PROGRAM_STEPS }]}
       />
@@ -231,7 +231,7 @@ export function Community() {
           <div className="container-x al-ath-in">
             <p className="al-k">// Sponsorship</p>
             <h2 id="ath-title" className="al-h2">{accent('Sponsored athletes.')}</h2>
-            <p className="al-comm-lead">Apex sponsors these fighters. Their records are their own work.</p>
+            <p className="al-comm-lead">Paid sponsorship only. These athletes are not shown as patients, and nothing here is a clinical endorsement or a result of any Apex treatment. Their records are their own work.</p>
             <ul className="al-ath-row" role="list" data-rail>
               {ATHLETES.map(a => (
                 <li key={a.name} className="al-card al-ath-card">

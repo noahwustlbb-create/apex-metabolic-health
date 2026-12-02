@@ -244,8 +244,8 @@ export function AppPhoneMockup({ inView, delay = 0.2 }: { inView: boolean; delay
               marginBottom: 6,
             }}
           >
-            <p style={{ fontSize: 7.5, fontWeight: 700, color: 'var(--text-primary)' }}>Testosterone</p>
-            <span style={{ fontSize: 8, color: 'var(--blue-dark)', fontWeight: 700 }}>22.4 nmol/L</span>
+            <p style={{ fontSize: 7.5, fontWeight: 700, color: 'var(--text-primary)' }}>Vitamin D</p>
+            <span style={{ fontSize: 8, color: 'var(--blue-dark)', fontWeight: 700 }}>68 nmol/L</span>
           </div>
           <svg
             viewBox="0 0 200 38"
