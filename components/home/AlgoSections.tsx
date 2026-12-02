@@ -322,7 +322,7 @@ export function WhyApex() {
   return (
     <section className="al-sec al-why" aria-labelledby="why-title">
       <div className="container-x">
-        <Head id="why-title" n="05" k="Why Apex" title="Doctor-led. No fluff." cap={['LegitScript certified', 'No GP referral', 'Australia-wide']} />
+        <Head id="why-title" n="05" k="Why Apex" title="Doctor-led. No fluff." cap={['AHPRA-registered doctors', 'No GP referral', 'Australia-wide']} />
         <div className="al-why-in">
           <ol className="al-why-cards" role="list">
             {REASONS.map((r, i) => (
